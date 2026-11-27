@@ -8,6 +8,7 @@ heroImage: "images/flaming-lips/flaming-lips-1.jpg"
 gallery:
   - "images/flaming-lips/flaming-lips-2.jpg"
   - "images/flaming-lips/flaming-lips-3.jpg"
+  - "images/flaming-lips/flaming-lips-crew-wayne-coyne.jpg"
 videos:
   - url: "images/flaming-lips/flaming-lips-commission-skulls.mp4"
     title: "The finished skull units"
