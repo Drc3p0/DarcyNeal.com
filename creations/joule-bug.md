@@ -2,7 +2,7 @@
 title: "Joule Bug"
 tag: "WEARABLE"
 summary: "A wearable insect pendant built around a joule thief circuit that gives depleted batteries a second life."
-date: 2026-11-27
+date: 2026-01-24
 order: 7
 heroImage: "images/joule-bug/joule-bug-1.jpg"
 gallery:

@@ -2,7 +2,7 @@
 title: "Pathlighter"
 tag: "PCB ART · WORKSHOP"
 summary: "A wearable LED lanyard board doubling as a fast, first-solder-friendly teaching tool. Over 450 students taught."
-date: 2026-11-27
+date: 2024-01-23
 order: 4
 heroImage: "images/pathlighter/pathlighter-glow.jpg"
 gallery:

@@ -2,7 +2,7 @@
 title: "EMF Explorer Badge"
 tag: "HARDWARE · WORKSHOP KIT"
 summary: "A wearable PCB that turns ambient electromagnetic noise into audio, and the basis for a workshop taught worldwide."
-date: 2026-11-27
+date: 2023-12-04
 order: 2
 heroImage: "images/emf-badge/emf-badge-2.jpg"
 gallery:

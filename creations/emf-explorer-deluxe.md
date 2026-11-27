@@ -2,7 +2,7 @@
 title: "EMF Explorer Deluxe"
 tag: "HARDWARE · PROTOTYPE"
 summary: "A multi-antenna EMF prototyping platform built in under three weeks during a Shenzhen manufacturing residency."
-date: 2026-11-27
+date: 2026-11-27  # first published on this site; never on the old WordPress site
 order: 3
 heroImage: "images/emf-explorer-deluxe/IMG_3790.jpg"
 gallery:

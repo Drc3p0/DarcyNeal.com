@@ -2,7 +2,7 @@
 title: "Sonic Textiles"
 tag: "WEARABLE · SOFT CIRCUIT"
 summary: "An ongoing series of textile MIDI controllers that turn fabric patterns into playable interfaces."
-date: 2026-11-27
+date: 2023-05-29
 order: 1
 heroImage: "images/sonic-textiles/sonic-textiles-1.jpg"
 gallery:

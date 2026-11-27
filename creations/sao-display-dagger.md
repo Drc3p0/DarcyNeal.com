@@ -2,7 +2,7 @@
 title: "SAO Display Dagger"
 tag: "PCB ART · LIMITED EDITION"
 summary: "A USB-C powered cyberpunk dagger built to display SAO badge accessories, hand-assembled in a limited run."
-date: 2026-11-27
+date: 2026-11-27  # first published on this site; never on the old WordPress site
 order: 8
 heroImage: "images/sao-dagger/sao-dagger-1.jpg"
 gallery:

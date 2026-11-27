@@ -2,7 +2,7 @@
 title: "Freeform LED Workshop"
 tag: "WORKSHOP"
 summary: "Illuminated freeform sculptures built with no PCB or breadboard, taught as a hands-on workshop with an accompanying zine."
-date: 2026-11-27
+date: 2026-11-27  # first published on this site; never on the old WordPress site
 order: 9
 heroImage: "images/freeform-led-workshop/IMG_5289.jpg"
 gallery:

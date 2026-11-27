@@ -2,7 +2,7 @@
 title: "DynaController PCB"
 tag: "PCB ART"
 summary: "A compact, portable PCB version of the DynaController, built for embedding in other installations."
-date: 2026-11-27
+date: 2026-01-24
 order: 6
 heroImage: "images/dynacontroller/dynacontroller-underside.jpg"
 gallery:

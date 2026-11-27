@@ -2,7 +2,7 @@
 title: "DynaController"
 tag: "INSTALLATION"
 summary: "A touch-activated sculpture built as the physical interface for the DynaMandala visual synthesizer, shown at 20+ events."
-date: 2026-11-27
+date: 2023-02-18
 order: 5
 heroImage: "images/dynacontroller/dynacontroller-illuminated.jpg"
 gallery:
