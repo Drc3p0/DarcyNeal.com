@@ -8,6 +8,13 @@ heroImage: "images/flaming-lips/flaming-lips-1.jpg"
 gallery:
   - "images/flaming-lips/flaming-lips-2.jpg"
   - "images/flaming-lips/flaming-lips-3.jpg"
+videos:
+  - url: "images/flaming-lips/flaming-lips-commission-skulls.mp4"
+    title: "The finished skull units"
+  - url: "images/flaming-lips/flaming-lips-commission-skull-demo.mp4"
+    title: "Skull sculpture, lit"
+  - url: "images/flaming-lips/flaming-lips-brain-prototype-demo.mp4"
+    title: "Brain prototype demo"
 ---
 
 A series of sound-reactive lighting sculptures made with Wayne Coyne of The Flaming Lips. Each piece is a standalone music box: an embedded microcontroller plays songs from a removable SD card and runs FFT analysis on the audio as it plays, so the RGB lighting inside the sculpture answers the frequencies in the music rather than running a fixed pattern.
