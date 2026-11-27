@@ -121,6 +121,7 @@ h1, h2, h3 { margin: 0; }
   letter-spacing: 1px;
   color: var(--text);
 }
+.site-nav .logo:hover { text-decoration: none; }
 .nav-right {
   display: flex;
   align-items: center;
@@ -696,9 +697,46 @@ h1, h2, h3 { margin: 0; }
 
 @media (max-width: 600px) {
   .work-grid { grid-template-columns: 1fr; }
-  .nav-links { gap: 18px; font-size: 12px; }
-  .site-nav { padding: 18px 20px; }
+  /* Logo and toggle on the first row, links wrapping underneath. */
+  .site-nav { padding: 16px 20px; flex-wrap: wrap; row-gap: 12px; }
+  .site-nav .logo { order: 1; white-space: nowrap; }
+  .nav-right { order: 2; display: contents; }
+  .theme-toggle { order: 2; }
+  .nav-links { order: 3; flex-basis: 100%; flex-wrap: wrap; gap: 10px 18px; font-size: 12px; }
   .hero { padding: 56px 20px 48px; }
   .hero h1 { font-size: 34px; }
   .hero p.lede { font-size: 17px; }
+}
+
+/* ---------- Contact ---------- */
+.contact-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  gap: 64px;
+  padding: 0 64px 120px;
+  max-width: 1240px;
+  margin: 0 auto;
+}
+.contact-form { display: flex; flex-direction: column; gap: 22px; }
+.contact-form label { display: flex; flex-direction: column; gap: 8px; }
+.contact-form label > span { font-size: 11px; letter-spacing: 1.2px; color: var(--text-muted); }
+.contact-form input, .contact-form select, .contact-form textarea {
+  font: 14px/1.6 'Azeret Mono', 'IBM Plex Mono', ui-monospace, monospace;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 0;
+  padding: 12px 14px;
+  width: 100%;
+}
+.contact-form input:focus, .contact-form select:focus, .contact-form textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-color: var(--accent); }
+.contact-form textarea { resize: vertical; }
+.contact-form .btn-pill { align-self: flex-start; cursor: pointer; }
+.contact-email .display-font { font-size: 40px; letter-spacing: -0.02em; margin-top: 10px; overflow-wrap: anywhere; }
+.contact-email a { color: var(--text); text-decoration: none; border-bottom: 1px solid var(--accent); }
+.contact-aside .label, .contact-email .label { font-size: 11px; letter-spacing: 1.2px; color: var(--text-muted); }
+.contact-aside ul { margin: 12px 0 0; padding-left: 18px; color: var(--text-muted); font-size: 13px; line-height: 1.7; }
+@media (max-width: 860px) {
+  .contact-main { grid-template-columns: minmax(0, 1fr); gap: 40px; padding: 0 24px 80px; }
+  .contact-email .display-font { font-size: 28px; }
 }

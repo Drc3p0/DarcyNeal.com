@@ -1,0 +1,49 @@
+// Eleventy build config for darcyneal.com.
+// Input is the repo root; output is _site/ (gitignored, deployed by GitHub Actions).
+// PATH_PREFIX and SITE_URL come from the environment so the same config works
+// at drc3p0.github.io/DarcyNeal.com/ now and at darcyneal.com later.
+import pluginRss from "@11ty/eleventy-plugin-rss";
+
+export default function (eleventyConfig) {
+  // Origin only; PATH_PREFIX carries the subpath. The feed plugin also installs
+  // the HTML base transform, which prefixes every root-relative link in the
+  // output, so templates use plain "/path" links and no `url` filter.
+  const siteUrl = process.env.SITE_URL || "https://drc3p0.github.io";
+
+  eleventyConfig.addPassthroughCopy("css");
+  eleventyConfig.addPassthroughCopy("js");
+  eleventyConfig.addPassthroughCopy("images");
+  eleventyConfig.addPassthroughCopy("creation.html");
+
+  eleventyConfig.addGlobalData("siteUrl", siteUrl);
+
+  // Portfolio entries, newest first by date, then by explicit `order`.
+  eleventyConfig.addCollection("creations", (api) =>
+    api.getFilteredByTag("creations").sort((a, b) => {
+      const d = b.date - a.date;
+      return d !== 0 ? d : (a.data.order ?? 999) - (b.data.order ?? 999);
+    })
+  );
+
+  eleventyConfig.addFilter("head", (arr, n) => (arr || []).slice(0, n));
+  const prefix = process.env.PATH_PREFIX || "/";
+  // Site-relative path (as Eleventy gives it, no prefix) to a full URL that includes the prefix.
+  eleventyConfig.addFilter("toAbsolute", (path) => new URL((prefix + String(path).replace(/^\//, "")).replace(/^\//, ""), siteUrl).href);
+  eleventyConfig.addFilter("youtubeId", (url) => {
+    const m = String(url).match(/[?&]v=([^&]+)/) || String(url).match(/youtu\.be\/([^?&]+)/);
+    return m ? m[1] : null;
+  });
+  eleventyConfig.addFilter("isoDate", (d) => new Date(d).toISOString().slice(0, 10));
+
+  // Adds the date/url filters used by feed.njk and (once) the HTML base
+  // transform that prefixes root-relative links with PATH_PREFIX.
+  eleventyConfig.addPlugin(pluginRss);
+
+  return {
+    dir: { input: ".", output: "_site", includes: "_includes", data: "_data" },
+    pathPrefix: process.env.PATH_PREFIX || "/",
+    templateFormats: ["md", "njk"],
+    markdownTemplateEngine: "njk",
+    htmlTemplateEngine: "njk",
+  };
+}

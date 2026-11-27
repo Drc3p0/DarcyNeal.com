@@ -1,0 +1,51 @@
+---
+layout: base.njk
+permalink: /contact/
+title: Contact
+description: "Get in touch about workshops, custom interactive installations, and PCB art commissions."
+---
+<div class="page-header">
+  <div class="eyebrow mono">CONTACT</div>
+  <h1 class="display-font">Work with Darcy</h1>
+  <p class="dek">Workshops for events, schools, and festivals. Custom interactive installations. PCB art and kits, designed for production. Say what you have in mind and roughly when.</p>
+</div>
+
+<div class="contact-main">
+{%- if site.formspreeId and site.turnstileSiteKey %}
+  <form class="contact-form" action="https://formspree.io/f/{{ site.formspreeId }}" method="POST">
+    <label for="c-name"><span class="mono">NAME</span><input id="c-name" name="name" type="text" required autocomplete="name"></label>
+    <label for="c-email"><span class="mono">EMAIL</span><input id="c-email" name="email" type="email" required autocomplete="email"></label>
+    <label for="c-type"><span class="mono">WHAT IS THIS ABOUT?</span>
+      <select id="c-type" name="project_type" required>
+        <option value="" disabled selected>Choose one</option>
+        <option>Workshop</option>
+        <option>Installation or commission</option>
+        <option>PCB art or kit</option>
+        <option>Something else</option>
+      </select>
+    </label>
+    <label for="c-message"><span class="mono">MESSAGE</span><textarea id="c-message" name="message" rows="7" required></textarea></label>
+    <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" class="visually-hidden">
+    <div class="cf-turnstile" data-sitekey="{{ site.turnstileSiteKey }}"></div>
+    <button type="submit" class="btn-pill">Send →</button>
+  </form>
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+{%- else %}
+  <div class="contact-email">
+    <div class="mono label">EMAIL</div>
+    <p class="display-font" data-email="{{ site.email | reverse }}"><noscript>{{ site.email.split('@')[0] }} at {{ site.email.split('@')[1] }}</noscript></p>
+    <script>
+      // The address is stored reversed in the markup so address harvesters skip it; readers see it normally.
+      (function () { var el = document.querySelector('[data-email]'); var a = el.getAttribute('data-email').split('').reverse().join(''); el.innerHTML = '<a href="mailto:' + a + '">' + a + '</a>'; })();
+    </script>
+  </div>
+{%- endif %}
+  <aside class="contact-aside">
+    <div class="mono label">WHAT TO INCLUDE</div>
+    <ul>
+      <li>The event, venue, or space, and the dates you're working toward</li>
+      <li>Group size for workshops, or the scale of the piece for installations</li>
+      <li>Budget range, if you have one</li>
+    </ul>
+  </aside>
+</div>

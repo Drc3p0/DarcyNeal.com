@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{%- set pageTitle = (title + " · " + site.name) if title else (site.name + " · " + site.tagline) %}
+{%- set pageDesc = description or summary or site.description %}
+{%- set pageImage = (heroImage or "images/emf-badge/emf-badge-2.jpg") %}
+<title>{{ pageTitle }}</title>
+<meta name="description" content="{{ pageDesc }}">
+<link rel="canonical" href="{{ page.url | toAbsolute }}">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:type" content="{{ 'article' if tags and 'creations' in tags else 'website' }}">
+<meta property="og:title" content="{{ title or site.name }}">
+<meta property="og:description" content="{{ pageDesc }}">
+<meta property="og:url" content="{{ page.url | toAbsolute }}">
+<meta property="og:image" content="{{ pageImage | toAbsolute }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ title or site.name }}">
+<meta name="twitter:description" content="{{ pageDesc }}">
+<meta name="twitter:image" content="{{ pageImage | toAbsolute }}">
+<link rel="alternate" type="application/atom+xml" title="{{ site.name }}" href="/feed.xml">
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,300;0,400;1,300&family=Azeret+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="/css/style.css">
+<script src="/js/theme.js"></script>
+</head>
+<body>
+
+<nav class="site-nav">
+  <a class="logo mono" href="/">DARCY NEAL</a>
+  <div class="nav-right">
+    <div class="nav-links mono">
+      {%- for item in site.nav %}
+      <a href="{{ item.href }}"{% if page.url.startsWith(item.href) %} class="active"{% endif %}>{{ item.label }}</a>
+      {%- endfor %}
+    </div>
+    <button class="theme-toggle" data-theme-toggle type="button" aria-label="Toggle light and dark theme"></button>
+  </div>
+</nav>
+
+{{ content | safe }}
+
+{%- if not homeFooter %}
+<footer class="site-footer mono">
+  <div>darcyneal.com</div>
+  <div><a href="/contact/">Contact</a> · <a href="/feed.xml">RSS</a></div>
+</footer>
+{%- endif %}
+
+<script src="/js/reveal.js"></script>
+</body>
+</html>

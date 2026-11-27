@@ -1,0 +1,32 @@
+{
+  "name": "Darcy Neal",
+  "tagline": "Interactive Hardware Design",
+  "description": "Darcy Neal is an interactive audio-visual hardware designer and educator. Wearables, PCB art, installations, and the workshops that teach them.",
+  "email": "hello@darcyneal.com",
+  "location": "Portland, OR",
+  "nav": [
+    {
+      "label": "CREATIONS",
+      "href": "/work/"
+    },
+    {
+      "label": "WORKSHOPS",
+      "href": "/workshops/"
+    },
+    {
+      "label": "MUSIC",
+      "href": "/music/"
+    },
+    {
+      "label": "ABOUT",
+      "href": "/about/"
+    },
+    {
+      "label": "CONTACT",
+      "href": "/contact/"
+    }
+  ],
+  "formspreeId": "",
+  "turnstileSiteKey": "",
+  "_comment": "formspreeId: the id from a Formspree form whose notification address is hello@darcyneal.com. turnstileSiteKey: the Site Key from a Cloudflare Turnstile widget for this domain (the Secret Key goes into Formspree's CAPTCHA settings, never here). While either is empty, the contact page shows the email address instead of the form."
+}

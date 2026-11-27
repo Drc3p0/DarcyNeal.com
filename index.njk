@@ -1,0 +1,55 @@
+---
+layout: base.njk
+permalink: /
+homeFooter: true
+---
+<div class="hero">
+  <h1 class="display-font">Darcy Neal</h1>
+  <p class="lede body-font">Interactive audio-visual hardware designer and educator. Fifteen-plus years building things that light up, make noise, and teach people how they work.</p>
+  <div class="meta mono">Portland, OR · SporkLogic · Crowd Supply · PCC Makerspace (5 yrs)</div>
+</div>
+
+<div class="section section-centered" id="work">
+  <h2 class="display-font section-heading reveal">See the latest &amp; greatest</h2>
+  <div class="work-grid reveal-group">
+    {%- for entry in collections.creations | head(3) %}
+    {% include "card.njk" %}
+    {%- endfor %}
+  </div>
+  <a href="/work/" class="btn-pill btn-pill-centered reveal">View all work →</a>
+</div>
+
+<div class="section section-centered workshops-feature" id="workshops">
+  <h2 class="display-font section-heading reveal">Hands-on electronics, taught in person</h2>
+  <p class="feature-dek reveal">Soldering and circuit workshops run at hacker cons, maker fairs, and artist residencies worldwide: DEF CON, HOPE, ToorCamp, Chaos Communication Congress, Open Hardware Summit, Bay Area Maker Faire.</p>
+  <div class="workshop-masonry reveal-group">
+    <figure class="reveal"><img src="/images/emf-badge/emf-badge-in-hand.jpg" alt="EMF Explorer badge held in hand" loading="lazy"></figure>
+    <figure class="reveal"><img src="/images/freeform-led-workshop/IMG_5289.png" alt="Freeform LED sculpture workshop" loading="lazy"></figure>
+    <figure class="reveal"><img src="/images/pathlighter/pathlighter-assembly.jpg" alt="Pathlighter soldering workshop assembly" loading="lazy"></figure>
+  </div>
+  <a href="/workshops/" class="btn-pill btn-pill-centered reveal">See all workshops →</a>
+</div>
+
+<footer class="home-footer">
+  <div class="home-footer-grid">
+    <div class="home-footer-col">
+      <div class="label mono">ABOUT</div>
+      <p>Founder of SporkLogic. Background spans animatronic fabrication, boutique synthesizer production at 4MS Company, and five years directing Portland Community College's makerspace.</p>
+      <a href="/about/" class="btn-pill">Read the full bio →</a>
+    </div>
+    <div class="home-footer-col">
+      <div class="label mono">DAY JOB</div>
+      <p>Campaign Project Manager at Crowd Supply, helping open-source hardware creators launch and fund their own products.</p>
+      <a class="btn-pill" href="https://www.crowdsupply.com/" target="_blank" rel="noopener">crowdsupply.com →</a>
+    </div>
+    <div class="home-footer-col">
+      <div class="label mono">GET IN TOUCH</div>
+      <p class="mono" style="font-size:13px;">Workshops, installations, and PCB art commissions.</p>
+      <a href="/contact/" class="btn-pill">Contact →</a>
+    </div>
+  </div>
+  <div class="site-footer mono">
+    <div>darcyneal.com</div>
+    <div class="home-footer-archive"><a href="/music/">Music (archive) →</a> · <a href="/feed.xml">RSS</a></div>
+  </div>
+</footer>

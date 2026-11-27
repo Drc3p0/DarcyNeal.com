@@ -1,0 +1,18 @@
+---
+layout: base.njk
+permalink: /work/
+title: Creations
+description: "Wearables, PCB art, installations, and the interactive hardware built around them, from one-off commissions to kits run in the thousands."
+---
+<div class="page-header">
+  <div class="eyebrow mono">CREATIONS</div>
+  <h1 class="display-font">The full body of work</h1>
+  <p class="dek">{{ description }}</p>
+</div>
+<div class="section" id="work">
+  <div class="work-grid reveal-group">
+    {%- for entry in collections.creations %}
+    {% include "card.njk" %}
+    {%- endfor %}
+  </div>
+</div>

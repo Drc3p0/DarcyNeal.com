@@ -1,0 +1,48 @@
+---
+layout: base.njk
+---
+<main>
+<div class="post-header">
+  <div class="eyebrow mono">{{ tag }}</div>
+  <h1 class="display-font">{{ title }}</h1>
+</div>
+<div class="post-hero"><img src="/{{ heroImage }}" alt="{{ title }}"></div>
+<div class="post-body-wrap">
+  <div class="rail mono">THE PROJECT</div>
+  <div class="post-body">{{ content | safe }}</div>
+</div>
+{%- if gallery and gallery.length %}
+<div class="post-gallery">
+  {%- for src in gallery %}
+  <figure><img src="/{{ src }}" alt="{{ title }}" loading="lazy"></figure>
+  {%- endfor %}
+</div>
+{%- endif %}
+{%- if videos and videos.length %}
+<div class="post-videos">
+  {%- for v in videos %}
+  <div>
+    {%- if v.url | youtubeId %}
+    <div class="video-embed"><iframe src="https://www.youtube.com/embed/{{ v.url | youtubeId }}" title="{{ v.title or title }}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+    {%- else %}
+    <div class="video-embed"><video src="/{{ v.url }}" controls preload="metadata"></video></div>
+    {%- endif %}
+    {%- if v.title %}<div class="video-caption mono">{{ v.title }}</div>{% endif %}
+  </div>
+  {%- endfor %}
+</div>
+{%- endif %}
+<div class="post-tags"><div class="tag mono">{{ tag.split('·')[0].trim() }}</div></div>
+<div class="section more-work">
+  <div class="section-label mono reveal">MORE WORK</div>
+  <div class="work-grid reveal-group">
+    {%- set shown = 0 %}
+    {%- for entry in collections.creations %}
+      {%- if entry.url != page.url and shown < 3 %}
+        {%- set shown = shown + 1 %}
+        {% include "card.njk" %}
+      {%- endif %}
+    {%- endfor %}
+  </div>
+</div>
+</main>
