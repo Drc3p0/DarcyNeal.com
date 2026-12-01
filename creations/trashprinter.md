@@ -13,6 +13,8 @@ gallery:
   - "images/trashprinter/trashprinter-extra-2.jpg"
   - "images/trashprinter/trashprinter-2018-platform.jpg"
 videos:
+  - url: "https://www.youtube.com/watch?v=3Kt8H6XI5RY"
+    title: "Trashprinter footage"
   - url: "images/trashprinter/trashprinter-printing.mp4"
     title: "Printing from shredded plastic"
   - url: "images/trashprinter/trashprinter-spiral-vase.mp4"
