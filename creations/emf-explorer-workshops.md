@@ -1,0 +1,20 @@
+---
+title: "EMF Explorer Workshops"
+tag: "WORKSHOP · HARDWARE"
+summary: "Build an EMF Explorer badge, then go listening: a soldering workshop that scales to 50 students and has been taught to over a thousand people worldwide."
+date: 2024-04-01
+year: "2023 to present"
+heroImage: "images/emf-workshops/emf-workshop-bamf-2024.jpg"
+gallery:
+  - "images/emf-workshops/emf-workshop-39c3-stations.jpg"
+  - "images/emf-workshops/emf-workshop-toorcamp-2024.jpg"
+  - "images/emf-workshops/emf-workshop-dadalab.jpg"
+  - "images/emf-workshops/emf-workshop-bamf-2025-1.jpg"
+  - "images/emf-workshops/emf-workshop-bamf-2025-2.jpg"
+---
+
+Listen to the electromagnetic fields around you. This workshop covers what EMF is, where it comes from, how to listen to it, and how to build your own sensing device: the [EMF Explorer](https://emfexplorer.space) badge, a beginner soldering kit. Each participant builds and keeps their own badge, then the group heads out on a sound exploration walk to find what the room, the street, and their own pockets are transmitting.
+
+The badge takes about an hour to assemble, has 19 parts plus the circuit board, is rated for ages 14 and up, and needs no prior experience. The workshop is designed to run at scale, for groups of up to 50 at hackerspaces, schools, museums, and festivals, and has been taught to over 1,000 people.
+
+It has run at DEF CON, Chaos Communication Congress, Hackaday Supercon, HOPE, EMF Camp, ToorCamp, dadaLab, and Maker Faire, among others. To bring the workshop to your event, see the [booking page](https://emfexplorer.space/workshops.html). Kits are sold through Maker Shed, iFixit, Pimoroni, and New Media Contemporary in Dallas; see [emfexplorer.space](https://emfexplorer.space) for the current list.
