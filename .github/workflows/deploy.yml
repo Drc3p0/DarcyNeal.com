@@ -1,8 +1,9 @@
 # Builds the Eleventy site and publishes _site/ to GitHub Pages on every push to main.
 # In the repo's Settings > Pages, set "Source" to "GitHub Actions" once; after that
 # pushing to main is the whole deploy.
-# When darcyneal.com points at this repo (CNAME file + custom domain in Pages
-# settings), change PATH_PREFIX to "/" and SITE_URL to "https://darcyneal.com".
+# Serves darcyneal.com (custom domain set in Settings > Pages; with an Actions
+# deploy the CNAME file is not used). To go back to the github.io subpath, set
+# PATH_PREFIX to /DarcyNeal.com/ and SITE_URL to https://drc3p0.github.io.
 name: Deploy site
 on:
   push:
@@ -27,8 +28,8 @@ jobs:
       - run: npm ci
       - run: npx @11ty/eleventy
         env:
-          PATH_PREFIX: /DarcyNeal.com/
-          SITE_URL: https://drc3p0.github.io
+          PATH_PREFIX: /
+          SITE_URL: https://darcyneal.com
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

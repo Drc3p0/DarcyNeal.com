@@ -1,14 +1,14 @@
 // Eleventy build config for darcyneal.com.
 // Input is the repo root; output is _site/ (gitignored, deployed by GitHub Actions).
 // PATH_PREFIX and SITE_URL come from the environment so the same config works
-// at drc3p0.github.io/DarcyNeal.com/ now and at darcyneal.com later.
+// at darcyneal.com (and still at drc3p0.github.io/DarcyNeal.com/ via build:pages).
 import pluginRss from "@11ty/eleventy-plugin-rss";
 
 export default function (eleventyConfig) {
   // Origin only; PATH_PREFIX carries the subpath. The feed plugin also installs
   // the HTML base transform, which prefixes every root-relative link in the
   // output, so templates use plain "/path" links and no `url` filter.
-  const siteUrl = process.env.SITE_URL || "https://drc3p0.github.io";
+  const siteUrl = process.env.SITE_URL || "https://darcyneal.com";
 
   eleventyConfig.addPassthroughCopy("css");
   eleventyConfig.addPassthroughCopy("js");
