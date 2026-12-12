@@ -11,9 +11,8 @@ gallery:
   - "images/dynacontroller/dynacontroller-sunlight.jpg"
   - "images/dynacontroller/dynacontroller-underside.jpg"
 ---
+The DynaController is a touch-activated sculpture that serves as the physical interface for the DynaMandala, an interactive 3D visual synthesizer built in Unreal Engine. Touching the capacitive points on the controller sends parameters into the DynaMandala in real time, bending the 3D geometry and triggering sound through a quadraphonic speaker system. Each player's touches produce a different mix of visuals and audio.
 
-The DynaController is a custom touch-activated sculpture built as the physical interface for the DynaMandala, an interactive 3D visual synthesizer created in Unreal Engine. Touching the controller's capacitive points sends parameters into the DynaMandala in real time, modulating 3D geometry and triggering audio through a quadraphonic speaker system. The result is a fully immersive environment where each player's interaction produces a unique combination of visuals and sound.
+The DynaMandala is the work of game developer Stefan Henry Biskup III, who scripted the whole system in Unreal Engine. Darcy designed, built, and programmed the DynaController to give the installation a physical body. Daniel Young programmed the LED animations running through the controller's surface.
 
-The DynaMandala is the work of game developer Stefan Henry Biskup III, who built the entire system in custom Unreal Engine scripting. The DynaController was designed, built, and programmed by Darcy Neal to complete the physical experience of the installation. LED animations throughout the controller interface were programmed by Daniel Young.
-
-The project has been shown at over 20 events, including CONSTELLATIONS '23 at CETI.institute. More information at [dynamandala.com](https://dynamandala.com).
+The piece has been shown at more than 20 events, including CONSTELLATIONS '23 at CETI.institute. More at [dynamandala.com](https://dynamandala.com).

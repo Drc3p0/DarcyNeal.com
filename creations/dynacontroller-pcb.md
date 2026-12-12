@@ -9,7 +9,6 @@ gallery:
   - "images/dynacontroller/dynacontroller-headshot.png"
 needsVerification: true
 ---
+The DynaController PCB is a compact, portable version of the full-size DynaController sculpture. It carries the same touchpoint layout on a circuit board, which makes it easy to hand to other creators and, with the optional terminal connectors, to embed inside other installations.
 
-The DynaController PCB is a compact, portable version of the full-scale DynaController sculpture. It replicates the touchpoint layout of the original controller in a PCB form factor, making it easier to collaborate with other creators and suitable for embedding inside interactive installations via optional terminal connectors.
-
-The board uses JLCPCB's multi-color silkscreen process, which produces full-color detail directly on the PCB surface. The design connects to the DynaMandala visual synthesizer. More about the full project at [dynamandala.com](https://dynamandala.com).
+The board uses JLCPCB's multi-color silkscreen process for full-color detail straight on the PCB. It connects to the DynaMandala visual synthesizer. More about the full project at [dynamandala.com](https://dynamandala.com).

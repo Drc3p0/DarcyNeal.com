@@ -10,9 +10,8 @@ gallery:
   - "images/pathlighter/pathlighter-ccc23.jpg"
   - "images/pathlighter/pathlighter-front-back.jpg"
 ---
+The Pathlighter (first called the Glow Club PCB) is a wearable LED board that works as both a teaching tool and a piece of PCB art. Worn on a lanyard, it lights up at night. The soldermask, silkscreen, and bare fiberglass of the board are the art surface.
 
-The Pathlighter PCB (originally called the Glow Club PCB) is a wearable LED circuit designed as both a teaching tool and a piece of PCB art. Worn on a lanyard, it lights up at night using the fabrication layers of the board itself as the art surface: soldermask, silkscreen, and substrate used as visual elements rather than purely functional ones.
+It started as the soldering platform for [thereuglow.club](https://thereuglow.club), a community built around learning electronics through wearable light art. The design is deliberately quick: a first-time solderer finishes one in about 20 minutes. That makes it a good fit for busy events where more people want in than there are seats, and that revolving-door format has put the board in the hands of more than 450 students so far.
 
-The board was originally created as the soldering platform for [thereuglow.club](https://thereuglow.club), a community built around learning electronics through wearable light art. The design is intentionally fast to build; first-time solderers can complete it in about 20 minutes. That makes it well-suited for high-throughput workshop environments where demand exceeds space, and that revolving-door format has let the workshop reach over 450 students to date.
-
-The Pathlighter has been taught at ToorCamp 2022 and Chaos Communication Camp 2023, and has since spread to larger events. GitHub project files are available for anyone who wants to study or build on the design.
+Darcy taught the Pathlighter at ToorCamp 2022 and Chaos Communication Camp 2023, and it has moved on to larger events since. The project files are on GitHub for anyone who wants to study or build on the design.

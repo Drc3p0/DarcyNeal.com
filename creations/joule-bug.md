@@ -11,7 +11,6 @@ gallery:
   - "images/joule-bug/joule-bug-back.jpg"
 needsVerification: true
 ---
+The Joule Bug is a wearable insect pendant built around a joule thief, a self-oscillating boost converter that pulls the last charge out of batteries too weak to run anything else. It steps the leftover voltage up far enough to light an LED, so dead cells get a second life around someone's neck.
 
-The Joule Bug is a wearable insect pendant built around a joule thief circuit, a self-oscillating boost converter that extracts the remaining charge from batteries too depleted to power conventional electronics. The circuit steps up the residual voltage enough to drive an LED, giving dead cells a second life.
-
-The front of the pendant is decorative PCB art. The fabrication layers of the board itself are used as art layers: soldermask, silkscreen, and fiberglass substrate become the visual surface rather than purely functional elements. This version uses a lead-free HASL silver finish with blue soldermask.
+The front of the pendant is PCB art. Soldermask, silkscreen, and fiberglass are used as art layers rather than hidden under a case. This version has a lead-free HASL silver finish on blue soldermask.

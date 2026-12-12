@@ -10,9 +10,8 @@ gallery:
   - "images/sao-dagger/sao-dagger-macro.jpg"
 needsVerification: true
 ---
+The SAO Display Dagger is a USB-C powered stand for SAO (Simple Add-On) badge accessories, shaped like a cyberpunk dagger. A header rail runs the length of the blade so several SAOs can be mounted at once, which means a hacker convention collection can be on display all year instead of only at events.
 
-The SAO Display Dagger is a USB-C powered display platform for SAO (Simple Add-On) badge accessories, shaped as a cyberpunk dagger. A header rail runs the full length of the blade, letting multiple SAOs be mounted and displayed simultaneously so you can show off a hacker convention collection year-round rather than just at events.
+Power comes in over USB-C. A slide switch in the handle drives an LED strip along the blade edge, giving it a cyan neon glow. The blade uses a multicolor UV soldermask with ENIG accents. The shape was first designed for Neotropolis.
 
-Power comes from USB-C. A slide switch in the handle controls an LED strip running along the blade edge, casting a cyan neon glow. The blade PCB uses a multicolor UV soldermask with ENIG accents. The shape was originally designed for Neotropolis.
-
-Every unit is hand-assembled. This was a limited edition run sold at DEF CON and Hackaday's Supercon.
+Every unit is hand-assembled. It was a limited run sold at DEF CON and Hackaday's Supercon.
