@@ -20,6 +20,7 @@
 <meta name="twitter:description" content="{{ pageDesc }}">
 <meta name="twitter:image" content="{{ pageImage | toAbsolute }}">
 <link rel="alternate" type="application/atom+xml" title="{{ site.name }}" href="/feed.xml">
+{% jsonld page, title, pageDesc, pageImage, tags, tag, site %}
 
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,300;0,400;1,300&family=Azeret+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="/css/style.css">

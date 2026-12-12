@@ -28,5 +28,11 @@
   ],
   "formspreeId": "",
   "turnstileSiteKey": "",
-  "_comment": "formspreeId: the id from a Formspree form whose notification address is hello@darcyneal.com. turnstileSiteKey: the Site Key from a Cloudflare Turnstile widget for this domain (the Secret Key goes into Formspree's CAPTCHA settings, never here). While either is empty, the contact page shows the email address instead of the form."
+  "_comment": "formspreeId: the id from a Formspree form whose notification address is hello@darcyneal.com. turnstileSiteKey: the Site Key from a Cloudflare Turnstile widget for this domain (the Secret Key goes into Formspree's CAPTCHA settings, never here). While either is empty, the contact page shows the email address instead of the form.",
+  "sameAs": [
+    "https://sporklogic.com",
+    "https://github.com/drc3p0",
+    "https://hachyderm.io/@drc3p0",
+    "https://instagram.com/drc3p0"
+  ]
 }

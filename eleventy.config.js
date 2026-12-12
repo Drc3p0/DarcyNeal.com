@@ -27,6 +27,26 @@ export default function (eleventyConfig) {
 
   eleventyConfig.addFilter("head", (arr, n) => (arr || []).slice(0, n));
   const prefix = process.env.PATH_PREFIX || "/";
+  // Structured data for search engines and AI assistants (see _includes/base.njk).
+  eleventyConfig.addShortcode("jsonld", (page, title, desc, image, tags, tag, site) => {
+    const abs = (p) => new URL((prefix + String(p).replace(/^\//, "")).replace(/^\//, ""), siteUrl).href;
+    const person = { "@type": "Person", "@id": `${siteUrl}/#person`, name: site.name, url: `${siteUrl}/`,
+      jobTitle: "Interactive audio-visual hardware designer and educator", description: site.description, email: site.email, sameAs: site.sameAs || [] };
+    const blocks = [];
+    const isMusic = tags && tags.includes("music"), isWork = tags && tags.includes("creations");
+    if (page.url === "/") blocks.push({ "@context": "https://schema.org", "@graph": [person, { "@type": "WebSite", name: site.name, url: `${siteUrl}/`, author: { "@id": `${siteUrl}/#person` } }] });
+    else if (page.url === "/about/") blocks.push({ "@context": "https://schema.org", ...person });
+    else if (isWork || isMusic) {
+      blocks.push({ "@context": "https://schema.org", "@type": isMusic ? "MusicGroup" : "CreativeWork", name: title, headline: title, description: desc, image: abs(image), url: abs(page.url),
+        datePublished: new Date(page.date).toISOString().slice(0, 10), author: { "@id": `${siteUrl}/#person` }, keywords: tag });
+      blocks.push({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: `${siteUrl}/` },
+        { "@type": "ListItem", position: 2, name: isMusic ? "Music" : "Creations", item: abs(isMusic ? "/music/" : "/work/") },
+        { "@type": "ListItem", position: 3, name: title, item: abs(page.url) }] });
+    }
+    return blocks.map((b) => `<script type="application/ld+json">${JSON.stringify(b)}</script>`).join("\n");
+  });
+
   // Site-relative path (as Eleventy gives it, no prefix) to a full URL that includes the prefix.
   eleventyConfig.addFilter("toAbsolute", (path) => new URL((prefix + String(path).replace(/^\//, "")).replace(/^\//, ""), siteUrl).href);
   eleventyConfig.addFilter("youtubeId", (url) => {
