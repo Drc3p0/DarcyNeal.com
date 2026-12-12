@@ -740,3 +740,99 @@ h1, h2, h3 { margin: 0; }
   .contact-main { grid-template-columns: minmax(0, 1fr); gap: 40px; padding: 0 24px 80px; }
   .contact-email .display-font { font-size: 28px; }
 }
+
+/* ---------- Home hero: field-line stage + collage ---------- */
+/* The canvas sits behind the split hero only (js/field.js, home page only).
+   Line color follows the theme accent; light mode needs more opacity to read on paper. */
+:root { --line-rgb: 206, 230, 204; --line-base: 0.13; }
+:root[data-theme="light"] { --line-rgb: 108, 95, 125; --line-base: 0.20; }
+.home-stage { position: relative; isolation: isolate; }
+#field { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; display: block; }
+.hero.hero-split {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: clamp(32px, 5vw, 72px);
+  align-items: center;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: clamp(48px, 7vw, 96px) 64px;
+}
+.hero-split .eyebrow { font-size: 11px; letter-spacing: 1.4px; text-transform: uppercase; color: var(--text-muted); }
+.hero-split h1 {
+  font-size: clamp(44px, 5.4vw, 74px);
+  font-weight: 300;
+  line-height: 0.98;
+  letter-spacing: -0.035em;
+  margin: 18px 0 28px;
+  text-wrap: balance;
+}
+.hero-split h1 em { font-style: italic; color: var(--accent); }
+.hero-split p.lede { font-size: 16px; line-height: 1.6; max-width: 48ch; }
+.hero-ctas { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 32px; }
+.btn-pill.btn-quiet { border-color: var(--border); color: var(--text-muted); }
+.btn-pill.btn-quiet:hover { border-color: var(--accent); color: var(--bg); background: var(--accent); }
+
+.collage {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr;
+  grid-template-areas: "a b c" "a d d";
+  gap: 8px;
+}
+.tile { position: relative; display: block; overflow: hidden; background: #0b0b0b; min-width: 0; border-radius: 2px; }
+.tile.a { grid-area: a; aspect-ratio: 3 / 4; align-self: stretch; }
+.tile.b { grid-area: b; aspect-ratio: 1; }
+.tile.c { grid-area: c; aspect-ratio: 1; }
+.tile.d { grid-area: d; aspect-ratio: 2 / 1; }
+.tile img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+/* The gray copy sits on top and fades out as the field reaches the tile, so each project wakes up in color. */
+.tile img.dormant { filter: grayscale(1) brightness(0.55) contrast(1.1); opacity: calc(1 - var(--s, 0) * 1.2); }
+.tile:hover img.dormant, .tile:focus-visible img.dormant { opacity: 0; }
+.tile-cap {
+  position: absolute; left: 10px; right: 10px; bottom: 9px;
+  display: flex; justify-content: space-between; gap: 8px;
+  font-size: 10px; letter-spacing: 0.8px; text-transform: uppercase;
+  color: #f2f2f2; opacity: calc(0.55 + var(--s, 0)); text-shadow: 0 1px 3px #000;
+}
+.tile:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* ---------- Ways to collaborate (home) ---------- */
+.collaborate { border-top: 1px solid var(--border); padding-top: 72px; padding-bottom: 96px; max-width: 1240px; margin: 0 auto; }
+.collaborate .eyebrow { font-size: 11px; letter-spacing: 1.4px; color: var(--text-muted); }
+.collaborate-heading {
+  font-size: clamp(34px, 4.6vw, 54px);
+  font-weight: 300;
+  letter-spacing: -0.03em;
+  line-height: 1.02;
+  max-width: 20ch;
+  margin: 14px 0 0;
+  text-wrap: balance;
+}
+.services {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+  margin: 48px 0 32px;
+}
+.service { background: var(--bg); padding: 28px 24px 32px; display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.service-tag { font-size: 10.5px; letter-spacing: 1.2px; text-transform: uppercase; color: var(--accent); }
+.service h3 { font-size: 28px; font-weight: 400; line-height: 1.1; letter-spacing: -0.01em; margin: 0; }
+.service p { margin: 0; color: var(--text-muted); font-size: 13px; line-height: 1.6; }
+.service-proof { margin-top: auto; padding-top: 14px; border-top: 1px solid var(--border); font-size: 11.5px; line-height: 1.5; }
+
+@media (max-width: 960px) {
+  .hero.hero-split { grid-template-columns: minmax(0, 1fr); padding-left: 24px; padding-right: 24px; }
+  .hero-split h1 { font-size: clamp(38px, 7vw, 56px); }
+  .services { grid-template-columns: minmax(0, 1fr); }
+  .collaborate { padding-left: 24px; padding-right: 24px; }
+}
+@media (max-width: 600px) {
+  .hero.hero-split { padding: 40px 20px 48px; }
+  .hero-split h1 { font-size: 36px; }
+  .collage { grid-template-columns: 1fr 1fr; grid-template-areas: "a b" "a c" "d d"; }
+  .tile.a { aspect-ratio: auto; }
+}
+@media (prefers-reduced-motion: reduce) { .tile img.dormant { opacity: 0; } }
+/* No hover on touch screens, so let the collage sit mostly in color there. */
+@media (hover: none) { .tile img.dormant { opacity: calc(0.45 - var(--s, 0)); } }

@@ -3,10 +3,26 @@ layout: base.njk
 permalink: /
 homeFooter: true
 ---
-<div class="hero">
-  <h1 class="display-font">Darcy Neal</h1>
-  <p class="lede body-font">Interactive audio-visual hardware designer and educator. Fifteen-plus years building interactive devices and teaching people how they work.</p>
-  <div class="meta mono">US based, available worldwide · SporkLogic </div>
+<div class="home-stage" id="stage">
+  <canvas id="field" aria-hidden="true"></canvas>
+  <section class="hero hero-split">
+    <div class="hero-copy">
+      <div class="eyebrow mono">Interactive audio-visual hardware · US based, available worldwide</div>
+      <h1 class="display-font">Electronics that light up, make noise, and show people how they <em>work</em>.</h1>
+      <p class="lede body-font">Interactive installations, PCB art, DIY electronics kits, and the hands-on workshops that get people building them. Fifteen-plus years in the hacker and maker community.</p>
+      <div class="hero-ctas">
+        <a class="btn-pill" href="#collaborate">Ways to collaborate →</a>
+        <a class="btn-pill btn-quiet" href="/work/">See the work →</a>
+      </div>
+    </div>
+    <div class="collage" id="collage" aria-label="Selected projects">
+      <a class="tile a" href="/creations/emf-explorer-badge/"><img src="/images/emf-badge/emf-badge-2.jpg" alt=""><img class="dormant" src="/images/emf-badge/emf-badge-2.jpg" alt="" aria-hidden="true"><span class="tile-cap mono"><span>EMF Explorer</span><span>Kit</span></span></a>
+      <a class="tile b" href="/creations/flaming-lips-led-sculptures/"><img src="/images/flaming-lips/flaming-lips-1.jpg" alt=""><img class="dormant" src="/images/flaming-lips/flaming-lips-1.jpg" alt="" aria-hidden="true"><span class="tile-cap mono"><span>Flaming Lips</span><span>Sculpture</span></span></a>
+      <a class="tile c" href="/creations/sao-lapel-pin-experiments/"><img src="/images/sao-lapel-pins/sao-hack-illuminated.jpg" alt=""><img class="dormant" src="/images/sao-lapel-pins/sao-hack-illuminated.jpg" alt="" aria-hidden="true"><span class="tile-cap mono"><span>SAO Lapel Pins</span><span>PCB art</span></span></a>
+      <a class="tile d" href="/creations/monolith-synth/"><img src="/images/monolith-synth/monolith-booth-ribbon.jpg" alt=""><img class="dormant" src="/images/monolith-synth/monolith-booth-ribbon.jpg" alt="" aria-hidden="true"><span class="tile-cap mono"><span>Monolith Synth</span><span>Installation</span></span></a>
+    </div>
+  </section>
+</div>
 </div>
 
 <div class="section section-centered" id="work">
@@ -28,6 +44,32 @@ homeFooter: true
     <figure class="reveal"><img src="/images/pathlighter/pathlighter-assembly.jpg" alt="Pathlighter soldering workshop assembly" loading="lazy"></figure>
   </div>
   <a href="/workshops/" class="btn-pill btn-pill-centered reveal">See all workshops →</a>
+</div>
+
+<div class="section collaborate" id="collaborate">
+  <div class="eyebrow mono reveal">WAYS TO COLLABORATE</div>
+  <h2 class="display-font collaborate-heading reveal">Workshops, installations, and circuit boards built to be looked at.</h2>
+  <div class="services reveal-group">
+    <article class="service reveal">
+      <div class="service-tag mono">Workshops</div>
+      <h3 class="display-font">Hands-on electronics workshops</h3>
+      <p>Soldering and circuit workshops for conferences, schools, festivals, and residencies. Everyone leaves with something they built and understand.</p>
+      <div class="service-proof mono">The EMF Explorer workshop alone has reached more than 1,000 people, in groups of up to 50.</div>
+    </article>
+    <article class="service reveal">
+      <div class="service-tag mono">Installations and commissions</div>
+      <h3 class="display-font">Custom interactive pieces</h3>
+      <p>Sound-reactive and touch-reactive objects, from circuit design and firmware to the enclosure.</p>
+      <div class="service-proof mono">LED sculptures for The Flaming Lips, the Monolith Synth, touch walls, and a motion-driven lighting commission.</div>
+    </article>
+    <article class="service reveal">
+      <div class="service-tag mono">PCB art and kits</div>
+      <h3 class="display-font">Circuit boards as artwork</h3>
+      <p>Badges, pins, and kits where the board itself carries the illustration, designed for production.</p>
+      <div class="service-proof mono">Creative PCB Design with KiCad, taught in Portland, Shenzhen, New York, and at WHY2025, 39C3, and BornHack.</div>
+    </article>
+  </div>
+  <a href="/contact/" class="btn-pill reveal">Start a conversation →</a>
 </div>
 
 <footer class="home-footer">
