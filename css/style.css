@@ -836,3 +836,22 @@ h1, h2, h3 { margin: 0; }
 @media (prefers-reduced-motion: reduce) { .tile img.dormant { opacity: 0; } }
 /* No hover on touch screens, so let the collage sit mostly in color there. */
 @media (hover: none) { .tile img.dormant { opacity: calc(0.45 - var(--s, 0)); } }
+
+/* ---------- Workshop history list (workshops page) ---------- */
+.workshop-history { border-top: 1px solid var(--border); padding-top: 64px; }
+.workshop-history .eyebrow { font-size: 11px; letter-spacing: 1.4px; color: var(--text-muted); margin-bottom: 12px; }
+.workshop-history .feature-dek { margin: 12px 0 32px; }
+.history-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--border); max-width: 1000px; }
+.history-list li { border-bottom: 1px solid var(--border); }
+.history-list a {
+  display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 6px 24px;
+  padding: 20px 0; color: var(--text); text-decoration: none;
+}
+.history-list a:hover .history-title { color: var(--accent); }
+.history-year { font-size: 12px; color: var(--text-muted); letter-spacing: 0.5px; padding-top: 6px; }
+.history-title { font-size: 26px; font-weight: 400; line-height: 1.15; letter-spacing: -0.01em; }
+.history-summary { grid-column: 2; font-size: 13px; line-height: 1.6; color: var(--text-muted); }
+@media (max-width: 600px) {
+  .history-list a { grid-template-columns: 1fr; }
+  .history-summary { grid-column: 1; }
+}

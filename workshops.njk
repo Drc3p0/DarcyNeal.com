@@ -36,3 +36,22 @@ heroImage: images/emf-badge/emf-badge-in-hand.jpg
     <div class="venues mono">Portland State University &middot; PDX Hackerspace &middot; WHY2025, Netherlands &middot; 39C3, Germany &middot; BornHack, Denmark &middot; Chaihuo Makerspace, Shenzhen</div>
   </div>
 </div>
+
+<div class="section workshop-history">
+  <div class="eyebrow mono reveal">WORKSHOP HISTORY</div>
+  <h2 class="display-font section-heading reveal">Workshop write-ups, 2013 to present</h2>
+  <p class="feature-dek reveal">Soldering, analog audio, soft circuits, MIDI, PCB art, and robotics, taught at art schools, hackerspaces, museums, and festivals.</p>
+  <ul class="history-list reveal-group">
+  {%- for entry in collections.creations %}
+    {%- if entry.data.tag and ("WORKSHOP" in entry.data.tag) and not ("WORKSHOP KIT" in entry.data.tag) %}
+    <li class="reveal">
+      <a href="{{ entry.url }}">
+        <span class="history-year mono">{{ entry.data.year or entry.date.getFullYear() }}</span>
+        <span class="history-title display-font">{{ entry.data.title }}</span>
+        <span class="history-summary">{{ entry.data.summary }}</span>
+      </a>
+    </li>
+    {%- endif %}
+  {%- endfor %}
+  </ul>
+</div>
