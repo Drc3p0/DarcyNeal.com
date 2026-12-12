@@ -855,3 +855,5 @@ h1, h2, h3 { margin: 0; }
   .history-list a { grid-template-columns: 1fr; }
   .history-summary { grid-column: 1; }
 }
+
+.post-gallery figcaption { font-size: 11px; line-height: 1.5; color: var(--text-muted); padding: 8px 10px 10px; letter-spacing: 0.3px; }

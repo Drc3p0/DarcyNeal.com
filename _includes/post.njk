@@ -13,8 +13,9 @@ layout: base.njk
 </div>
 {%- if gallery and gallery.length %}
 <div class="post-gallery">
-  {%- for src in gallery %}
-  <figure><img src="/{{ src }}" alt="{{ title }}" loading="lazy"></figure>
+  {%- for item in gallery %}
+  {%- set src = item.src or item %}
+  <figure><img src="/{{ src }}" alt="{{ item.caption or title }}" loading="lazy">{% if item.caption %}<figcaption class="mono">{{ item.caption }}</figcaption>{% endif %}</figure>
   {%- endfor %}
 </div>
 {%- endif %}
