@@ -8,39 +8,43 @@ homeFooter: true
   <section class="hero hero-split">
     <div class="hero-copy">
       <div class="eyebrow mono">Interactive audio-visual hardware · US based, available worldwide</div>
-      <h1 class="display-font">Electronics that light up, make noise, and show people how they <em>work</em>.</h1>
-      <p class="lede body-font">Interactive installations, PCB art, DIY electronics kits, and the hands-on workshops that get people building them. Fifteen-plus years in the hacker and maker community.</p>
+      <h1 class="display-font">I make interactive art and teach electronic hardware design.</h1>
+      <p class="lede body-font">I build musical instruments, light sculptures, and wearable electronics. In my workshops, I teach people how to draw a schematic, lay out a circuit board, and assemble and test their designs.</p>
       <div class="hero-ctas">
         <a class="btn-pill" href="#collaborate">Ways to collaborate →</a>
         <a class="btn-pill btn-quiet" href="/work/">See the work →</a>
       </div>
     </div>
     <div class="collage" id="collage" aria-label="Selected projects">
-      <a class="tile a" href="/creations/emf-explorer-badge/"><img src="/images/emf-badge/emf-badge-2.jpg" alt=""><img class="dormant" src="/images/emf-badge/emf-badge-2.jpg" alt="" aria-hidden="true"><span class="tile-cap mono"><span>EMF Explorer</span><span>Kit</span></span></a>
-      <a class="tile b" href="/creations/flaming-lips-led-sculptures/"><img src="/images/flaming-lips/flaming-lips-1.jpg" alt=""><img class="dormant" src="/images/flaming-lips/flaming-lips-1.jpg" alt="" aria-hidden="true"><span class="tile-cap mono"><span>Flaming Lips</span><span>Sculpture</span></span></a>
-      <a class="tile c" href="/creations/sao-lapel-pin-experiments/"><img src="/images/sao-lapel-pins/sao-hack-illuminated.jpg" alt=""><img class="dormant" src="/images/sao-lapel-pins/sao-hack-illuminated.jpg" alt="" aria-hidden="true"><span class="tile-cap mono"><span>SAO Lapel Pins</span><span>PCB art</span></span></a>
-      <a class="tile d" href="/creations/monolith-synth/"><img src="/images/monolith-synth/monolith-booth-ribbon.jpg" alt=""><img class="dormant" src="/images/monolith-synth/monolith-booth-ribbon.jpg" alt="" aria-hidden="true"><span class="tile-cap mono"><span>Monolith Synth</span><span>Installation</span></span></a>
+      <a class="tile a" href="/creations/emf-explorer-badge/"><img src="/images/emf-badge/emf-badge-2.jpg" alt=""><span class="tile-cap mono"><span>EMF Explorer</span><span>Kit</span></span></a>
+      <a class="tile b" href="/creations/creative-pcb-design-with-kicad/"><img src="/images/sao-lapel-pins/sao-aeon-eye-front-back.jpg" alt=""><span class="tile-cap mono"><span>KiCad</span><span>Workshop</span></span></a>
+      <a class="tile c" href="/creations/sao-lapel-pin-experiments/"><img src="/images/sao-lapel-pins/sao-hack-illuminated.jpg" alt=""><span class="tile-cap mono"><span>SAO Lapel Pins</span><span>PCB art</span></span></a>
+      <a class="tile d" href="/creations/monolith-synth/"><img src="/images/monolith-synth/monolith-booth-ribbon.jpg" alt=""><span class="tile-cap mono"><span>Monolith Synth</span><span>Installation</span></span></a>
     </div>
   </section>
 </div>
 </div>
 
 <div class="section section-centered" id="work">
-  <h2 class="display-font section-heading reveal">Explore their work</h2>
+  <h2 class="display-font section-heading reveal">Selected work</h2>
   <div class="work-grid reveal-group">
-    {%- for entry in collections.creations | head(3) %}
+    {%- for slug in ["freeform-led-workshop", "monolith-synth", "flaming-lips-oscillator"] %}
+    {%- for entry in collections.creations %}
+    {%- if entry.fileSlug == slug %}
     {% include "card.njk" %}
+    {%- endif %}
+    {%- endfor %}
     {%- endfor %}
   </div>
   <a href="/work/" class="btn-pill btn-pill-centered reveal">View all work →</a>
 </div>
 
 <div class="section section-centered workshops-feature" id="workshops">
-  <h2 class="display-font section-heading reveal">Hands-on electronics, taught in person</h2>
-  <p class="feature-dek reveal">Soldering and circuit workshops run at hacker cons, maker faires, and artist residencies worldwide.</p>
+  <h2 class="display-font section-heading reveal">Electronics workshops</h2>
+  <p class="feature-dek reveal">Build a listening device, solder a wire sculpture, or design a circuit board in KiCad.</p>
   <div class="workshop-masonry reveal-group">
     <figure class="reveal"><img src="/images/emf-badge/emf-badge-in-hand.jpg" alt="EMF Explorer badge held in hand" loading="lazy"></figure>
-    <figure class="reveal"><img src="/images/freeform-led-workshop/IMG_5289.jpg" alt="Freeform LED sculpture workshop" loading="lazy"></figure>
+    <figure class="reveal"><img src="/images/freeform-led-workshop/IMG_5307.jpg" alt="Soldering the wire frame of an LED sculpture" loading="lazy"></figure>
     <figure class="reveal"><img src="/images/pathlighter/pathlighter-assembly.jpg" alt="Pathlighter soldering workshop assembly" loading="lazy"></figure>
   </div>
   <a href="/workshops/" class="btn-pill btn-pill-centered reveal">See all workshops →</a>

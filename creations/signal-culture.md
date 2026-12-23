@@ -1,13 +1,18 @@
 ---
 title: "Signal Culture Toolmakers Residency"
 tag: "RESIDENCY · HARDWARE"
-summary: "A 2016 Toolmakers Residency at Signal Culture in Owego, New York, spent developing interactive sensors for music and experimenting with the studio's analog video gear."
+summary: "At Signal Culture’s electronics workbench in Owego, New York, I experimented with sensors as MIDI inputs for musical instruments."
 date: 2016-02-26
 year: "2016"
 heroImage: "images/signal-culture/signal-culture-2.jpg"
 gallery:
   - src: "images/signal-culture/signal-culture-1.jpg"
-    caption: "The bench at Signal Culture"
+    caption: "The electronics workbench at Signal Culture"
 videos: []
 ---
-In 2016 Darcy attended [Signal Culture](http://signalculture.org/darcy-neal.html) in New York for a Toolmakers Residency. The time went into developing interactive sensors for music, with the studio's collection of analog video gear close at hand for experiments along the way.
+
+[Signal Culture](https://signalculture.org/residency-program.html) brings experimental media artists together with people who build the tools they use. When I went to Owego, New York, in 2016, I was working on both sides of that relationship. I wanted to try out different ways of playing an electronic instrument, so I was building my own MIDI inputs.
+
+The Toolmaker Studio had an electronics workbench where I could wire up a sensor, try playing the instrument with it, then go right back to the circuit and make changes. That was the most useful part of the residency for me. I could spend time figuring out how a sensor felt to play once I had it working.
+
+I also got to experiment with the studio’s analog video equipment.

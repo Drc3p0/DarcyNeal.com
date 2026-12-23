@@ -13,6 +13,6 @@ needsVerification: true
 ---
 The EMF Explorer Deluxe is a larger prototyping platform that takes several antennas at once. The original badge listens through a single antenna; the Deluxe mixes multiple inputs, so the audio coming out of the ambient field is wider and more layered.
 
-Darcy built it during the Research at Scale residency in Shenzhen, China, hosted by [Chaihuo Makerspace](https://www.seeedstudio.com/chaihuo-makerspace), sponsored by Seeed Studio, and organized by the MIT Media Lab. Concept to working prototype took under three weeks. Working in the middle of the electronics supply chain is what made that schedule possible: sourcing, fabrication, and iteration all moved faster than they could anywhere else.
+Darcy built it during the [Research at Scale residency](/creations/research-at-scale/) in Shenzhen, China, hosted by [Chaihuo Makerspace](https://www.seeedstudio.com/chaihuo-makerspace), sponsored by Seeed Studio, and organized by the MIT Media Lab. Concept to working prototype took under three weeks. Working in the middle of the electronics supply chain is what made that schedule possible: sourcing, fabrication, and iteration all moved faster than they could anywhere else.
 
 More about the residency: [media.mit.edu/posts/research-at-scale](https://www.media.mit.edu/posts/research-at-scale/)

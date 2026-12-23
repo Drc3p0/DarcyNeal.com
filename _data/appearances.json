@@ -1,0 +1,128 @@
+[
+  {
+    "year": 2026,
+    "event": "Hackaday Supercon",
+    "topic": "Explore the EMF Around You · Badge assembly and listening walk",
+    "url": "https://hackaday.com/2026/10/14/2026-hackaday-supercon-workshops-are-open/"
+  },
+  {
+    "year": 2026,
+    "event": "Maker Faire Bay Area",
+    "topic": "EMF Explorer · Four sessions of Solder, Detect, Listen: Build Your Own EMF Explorer",
+    "url": "https://makerfaire.com/yearbook/projects/solder%2Cdetect%2Clisten%3Abuildyourownemfexplorer-2026/"
+  },
+  {
+    "year": 2026,
+    "event": "DEF CON 34",
+    "topic": "EMF Explorer · Surface-mount soldering, from 1206 to 0603 components",
+    "url": "https://defcon.outel.org/dcwp/dc34/activities/workshops-list/"
+  },
+  {
+    "year": 2026,
+    "event": "HOPE",
+    "topic": "Sensing the Hidden World of EMF · Build a listening device",
+    "url": "https://www.hope.net/workshops/"
+  },
+  {
+    "year": 2026,
+    "event": "Teardown",
+    "topic": "Talk on teaching EMF workshops at scale · Breakout sessions on hand assembly and KiCad",
+    "url": "https://www.crowdsupply.com/teardown/portland-2026/schedule"
+  },
+  {
+    "year": 2026,
+    "event": "EMF Camp",
+    "topic": "EMF Explorer · Solder a badge and listen to electromagnetic fields",
+    "url": "https://www.emfcamp.org/schedule/2026/258-sonifying-the-hidden-world-with-the-emf-explorer-badge"
+  },
+  {
+    "year": 2026,
+    "event": "Arai-Eek, Chiang Mai",
+    "topic": "Freeform LED sculpture and EMF Explorer workshops",
+    "url": "/creations/arai-eek/"
+  },
+  {
+    "year": 2026,
+    "event": "Open Hardware Summit, Berlin",
+    "topic": "EMF Explorer · Solder a badge and listen to electromagnetic fields",
+    "url": "/creations/emf-explorer-workshops/"
+  },
+  {
+    "year": 2026,
+    "event": "Open Hardware Summit, Berlin",
+    "topic": "Freeform LED sculpture",
+    "url": "/creations/freeform-led-workshop/"
+  },
+  {
+    "year": 2026,
+    "event": "KiCad panel, Shenzhen",
+    "topic": "Discussion with Sam Ettinger, Joey Castillo, and Evan Kahn",
+    "url": "/creations/research-at-scale/"
+  },
+  {
+    "year": 2026,
+    "event": "Chaihuo Makerspace, Shenzhen",
+    "topic": "Creative PCB Design with KiCad",
+    "url": "/creations/creative-pcb-design-with-kicad/"
+  },
+  {
+    "year": 2026,
+    "event": "TroubleMaker, Huaqiangbei, Shenzhen",
+    "topic": "Creative PCB Design with KiCad",
+    "url": "/creations/creative-pcb-design-with-kicad/"
+  },
+  {
+    "year": 2025,
+    "event": "39C3",
+    "topic": "Creative PCB Design with KiCad",
+    "url": "/creations/creative-pcb-design-with-kicad/"
+  },
+  {
+    "year": 2025,
+    "event": "Maker Faire Bay Area",
+    "topic": "EMF Explorer workshops on Saturday and Sunday",
+    "url": "https://makerfaire.com/maker/entry/explore-the-hidden-world-of-electromagnetic-frequencies-78189/"
+  },
+  {
+    "year": 2025,
+    "event": "WHY2025",
+    "topic": "EMF Explorer and creative PCB design",
+    "url": "https://program.why2025.org/why2025/speaker/P7RNRL/"
+  },
+  {
+    "year": 2025,
+    "event": "BornHack",
+    "topic": "Sensing the World Around You with EMF",
+    "url": "https://www.bornhack.dk/bornhack-2025/program/noscript/"
+  },
+  {
+    "year": 2025,
+    "event": "Teardown",
+    "topic": "Drop-in soldering workshop · DynaController exhibit with Daniel Young and Stefan Biskup III",
+    "url": "https://www.crowdsupply.com/teardown/portland-2025/schedule"
+  },
+  {
+    "year": 2024,
+    "event": "Maker Faire Bay Area",
+    "topic": "EMF Explorer Badge Soldering Workshop",
+    "url": "https://makerfaire.com/maker/entry/emf-explorer-badge-soldering-workshop-76813/"
+  },
+  {
+    "year": 2024,
+    "event": "Teardown",
+    "topic": "Two rounds of the surface-mount soldering challenge",
+    "url": "https://www.crowdsupply.com/teardown/portland-2024/schedule"
+  },
+  {
+    "year": 2024,
+    "event": "Open Hardware Summit, Montréal",
+    "topic": "Sensing the World Around You with EMF · Solder an EMF Explorer and listen to nearby electronics",
+    "url": "https://2024.oshwa.org/schedule/"
+  },
+  {
+    "year": 2023,
+    "event": "Chaos Communication Camp",
+    "topic": "Pathlighter badge workshop · Solder a wearable LED badge",
+    "url": "https://events.ccc.de/camp/2023/hub/camp23/en/event/solder-a-pathlighter-pcb-badge-day-1/"
+  }
+]

@@ -6,7 +6,7 @@ layout: base.njk
   <div class="eyebrow mono">{{ tag }}</div>
   <h1 class="display-font">{{ title }}</h1>
 </div>
-<div class="post-hero"><img src="/{{ heroImage }}" alt="{{ title }}"></div>
+<div class="post-hero{% if heroFit == 'contain' %} fit-image{% endif %}"><img src="/{{ heroImage }}" alt="{{ heroAlt or title }}"></div>
 <div class="post-body-wrap">
   <div class="rail mono">THE PROJECT</div>
   <div class="post-body">{{ content | safe }}</div>

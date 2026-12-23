@@ -558,6 +558,8 @@ h1, h2, h3 { margin: 0; }
   object-fit: cover;
   animation: kenburns 24s ease-in-out infinite alternate;
 }
+.post-hero.fit-image { max-height: none; }
+.post-hero.fit-image img { height: auto; max-height: 640px; object-fit: contain; animation: none; }
 @keyframes kenburns {
   from { transform: scale(1); }
   to { transform: scale(1.07); }
@@ -784,9 +786,6 @@ h1, h2, h3 { margin: 0; }
 .tile.c { grid-area: c; aspect-ratio: 1; }
 .tile.d { grid-area: d; aspect-ratio: 2 / 1; }
 .tile img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-/* The gray copy sits on top and fades out as the field reaches the tile, so each project wakes up in color. */
-.tile img.dormant { filter: grayscale(1) brightness(0.55) contrast(1.1); opacity: calc(1 - var(--s, 0) * 1.2); }
-.tile:hover img.dormant, .tile:focus-visible img.dormant { opacity: 0; }
 .tile-cap {
   position: absolute; left: 10px; right: 10px; bottom: 9px;
   display: flex; justify-content: space-between; gap: 8px;
@@ -833,9 +832,6 @@ h1, h2, h3 { margin: 0; }
   .collage { grid-template-columns: 1fr 1fr; grid-template-areas: "a b" "a c" "d d"; }
   .tile.a { aspect-ratio: auto; }
 }
-@media (prefers-reduced-motion: reduce) { .tile img.dormant { opacity: 0; } }
-/* No hover on touch screens, so let the collage sit mostly in color there. */
-@media (hover: none) { .tile img.dormant { opacity: calc(0.45 - var(--s, 0)); } }
 
 /* ---------- Workshop history list (workshops page) ---------- */
 .workshop-history { border-top: 1px solid var(--border); padding-top: 64px; }

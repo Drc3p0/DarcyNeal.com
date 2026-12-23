@@ -1,7 +1,7 @@
 ---
 title: "Monolith Synth"
 tag: "INSTRUMENT · BAY AREA MAKER FAIRE"
-summary: "A collaborative interactive synthesizer built in under a month for Teensy creator Paul Stoffregen, shown at the 2017 Bay Area Maker Faire, where it won Best in Class."
+summary: "An interactive synthesizer for three or more players. Separate panels control the arpeggiator, drum machine, and shared presets."
 date: 2017-05-20
 year: "2017"
 heroImage: "images/monolith-synth/monolith-booth-ribbon.jpg"

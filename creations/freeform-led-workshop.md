@@ -4,9 +4,11 @@ tag: "WORKSHOP"
 summary: "Illuminated freeform sculptures built with no PCB or breadboard, taught as a hands-on workshop with an accompanying zine."
 date: 2026-11-27  # first published on this site; never on the old WordPress site
 order: 9
-heroImage: "images/freeform-led-workshop/IMG_5289.jpg"
+heroFit: contain
+heroAlt: "A circular wire sculpture with glowing red LEDs held between two fingers"
+heroImage: "images/freeform-led-workshop/IMG_5296.jpg"
 gallery:
-  - "images/freeform-led-workshop/IMG_5296.jpg"
+  - "images/freeform-led-workshop/IMG_5289.jpg"
   - "images/freeform-led-workshop/IMG_5298.jpg"
   - "images/freeform-led-workshop/IMG_5304.jpg"
   - "images/freeform-led-workshop/IMG_5307.jpg"
@@ -17,4 +19,4 @@ needsVerification: true
 ---
 In this workshop students build illuminated freeform sculptures from LEDs, wire, and components, with no PCB or breadboard. The parts are bent and soldered directly into three-dimensional forms, so no two pieces come out alike.
 
-Darcy wrote a zine to go with it. The workshop has run at the Arai-Eek electronics artist residency in Chiang Mai, Thailand, and at Open Hardware Summit in Berlin in May 2026.
+Darcy wrote a zine to go with it. The workshop has run at the [Arai-Eek electronics artist residency](/creations/arai-eek/) in Chiang Mai, Thailand, and at Open Hardware Summit in Berlin in May 2026.

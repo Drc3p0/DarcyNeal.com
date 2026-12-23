@@ -8,11 +8,28 @@ description: "Wearables, PCB art, installations, and the interactive hardware bu
   <div class="eyebrow mono">CREATIONS</div>
   <h1 class="display-font">The full body of work</h1>
   <p class="dek">{{ description }}</p>
+  <a href="#residencies">Artist residencies ↓</a>
 </div>
+
 <div class="section" id="work">
+
   <div class="work-grid reveal-group">
     {%- for entry in collections.creations %}
-    {% include "card.njk" %}
+    {% if not entry.data.tag or not ("RESIDENCY" in entry.data.tag) %}{% include "card.njk" %}{% endif %}
     {%- endfor %}
   </div>
 </div>
+<section class="section workshop-history" id="residencies">
+  <h2 class="display-font section-heading">Artist residencies</h2>
+  <ul class="history-list">
+    {% for entry in collections.creations %}
+    {% if entry.data.tag and "RESIDENCY" in entry.data.tag %}
+    <li><a href="{{ entry.url }}">
+      <span class="history-year mono">{{ entry.data.year }}</span>
+      <span class="history-title display-font">{{ entry.data.title }}</span>
+      <span class="history-summary">{{ entry.data.summary }}</span>
+    </a></li>
+    {% endif %}
+    {% endfor %}
+  </ul>
+</section>

@@ -4,8 +4,7 @@
  * Field-line background behind the hero: horizontal contour lines drawn on a
  * canvas, warped by smooth 3D simplex noise so they drift like an organic
  * field. The cursor (or a slow phantom source when idle) parts the lines,
- * adds a radiating ripple, and wakes the collage tiles from grayscale to
- * color by proximity. Links and buttons switch the ripple to a finer grain.
+ * adds a radiating ripple, and brightens nearby captions. Links and buttons switch the ripple to a finer grain.
  *
  * Respects prefers-reduced-motion (one static frame, tiles in color), pauses
  * when the hero scrolls out of view, and drops to 1x rendering if frames
