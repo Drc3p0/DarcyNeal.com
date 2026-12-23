@@ -28,14 +28,22 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("head", (arr, n) => (arr || []).slice(0, n));
   const prefix = process.env.PATH_PREFIX || "/";
   // Structured data for search engines and AI assistants (see _includes/base.njk).
-  eleventyConfig.addShortcode("jsonld", (page, title, desc, image, tags, tag, site) => {
+  eleventyConfig.addFilter("words", text => text.trim().split(/\s+/).length);
+  eleventyConfig.addShortcode("jsonld", (page, title, desc, image, tags, tag, site, profile) => {
     const abs = (p) => new URL((prefix + String(p).replace(/^\//, "")).replace(/^\//, ""), siteUrl).href;
     const person = { "@type": "Person", "@id": `${siteUrl}/#person`, name: site.name, url: `${siteUrl}/`,
-      jobTitle: "Interactive audio-visual hardware designer and educator", description: site.description, email: site.email, sameAs: site.sameAs || [] };
+      jobTitle: profile.identity, description: profile.bios[0].text, email: site.email,
+      knowsAbout: profile.topics, image: abs("/images/music/solo/rock-lottery-dans-silverleaf.jpg"),
+      affiliation: profile.affiliations.map(name => ({ "@type": "Organization", name })),
+      subjectOf: profile.highlights.map(([year, name, detail, slug]) => ({ "@type":"WebPage", name, url:abs("/creations/" + slug + "/") })),
+      sameAs: site.sameAs.filter(url => !url.includes("sporklogic.com")) };
     const blocks = [];
     const isMusic = tags && tags.includes("music"), isWork = tags && tags.includes("creations");
     if (page.url === "/") blocks.push({ "@context": "https://schema.org", "@graph": [person, { "@type": "WebSite", name: site.name, url: `${siteUrl}/`, author: { "@id": `${siteUrl}/#person` } }] });
-    else if (page.url === "/about/") blocks.push({ "@context": "https://schema.org", ...person });
+    else if (["/about/", "/cv/", "/press/"].includes(page.url)) blocks.push({
+      "@context": "https://schema.org", "@type": page.url === "/about/" ? "ProfilePage" : "WebPage",
+      url: abs(page.url), name: title + " · " + site.name, mainEntity: person
+    });
     else if (isWork || isMusic) {
       blocks.push({ "@context": "https://schema.org", "@type": isMusic ? "MusicGroup" : "CreativeWork", name: title, headline: title, description: desc, image: abs(image), url: abs(page.url),
         datePublished: new Date(page.date).toISOString().slice(0, 10), author: { "@id": `${siteUrl}/#person` }, keywords: tag });

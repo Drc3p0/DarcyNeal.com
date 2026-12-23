@@ -1,0 +1,32 @@
+---
+layout: base.njk
+permalink: /press/
+title: Press Kit
+heroImage: images/music/solo/open-signal-av-party-2018.jpg
+---
+<main class="kit">
+  <header><span class="mono">PRESS KIT</span><h1 class="display-font">{{ site.name }}</h1>
+    <p class="kit-lead">{{ profile.identity | capitalize }}</p>
+    <p>{{ profile.pronouns }} · Based in the United States · Available worldwide</p>
+    <p>{% for org in profile.affiliations %}{{ org }}{% if not loop.last %} · {% endif %}{% endfor %}</p>
+    <div class="kit-links"><a href="/bio.txt" download="Darcy-Neal-bios.txt">Download bios (.txt)</a><a href="/cv/">View CV</a><a href="#photos">Press photos</a><a href="mailto:{{ site.email }}">{{ site.email }}</a></div>
+  </header>
+  {% for bio in profile.bios %}
+  <section class="kit-row">
+    <div><h2 class="display-font">{{ bio.label }} bio</h2><p class="mono">{{ bio.text | words }} words</p>
+    <button hidden type="button" class="btn-pill" data-copy="bio-{{ loop.index }}" aria-label="Copy {{ bio.label | lower }} bio">Copy bio</button><small role="status"></small></div>
+    <div id="bio-{{ loop.index }}">{% for paragraph in bio.text.split("\n\n") %}<p>{{ paragraph }}</p>{% endfor %}</div>
+  </section>
+  {% endfor %}
+  <section id="photos" class="kit-row"><h2 class="display-font">Press photos</h2><div>
+    <div class="kit-photos">
+      <figure><img src="/images/music/solo/open-signal-av-party-2018.jpg" alt="Darcy performing with electronics in front of projected visuals"><figcaption>Open Signal, Portland, 2018. Visuals by Megan McKissack.</figcaption></figure>
+      <figure><img src="/images/music/solo/rock-lottery-dans-silverleaf.jpg" alt="Darcy seated with an electric cello and bow"><figcaption>Electric cello at Dan’s Silverleaf.</figcaption></figure>
+    </div>
+    <p><a href="mailto:{{ site.email }}?subject=Press%20photo%20request">Request a high-resolution photo and credit line</a> before publishing. Please include the publication or event and your deadline.</p>
+  </div></section>
+  {% include "highlights.njk" %}
+  <section class="kit-row"><h2 class="display-font">Selected press</h2><div>{% include "coverage.njk" %}</div></section>
+  <section class="kit-row"><h2 class="display-font">Contact</h2><p>For interviews, speaking invitations, workshops, and commissions, email <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p></section>
+</main>
+<script src="/js/copy-bio.js" defer></script>

@@ -2,27 +2,18 @@
 permalink: /llms.txt
 eleventyExcludeFromCollections: true
 ---
-# Darcy Neal
+# {{ site.name }} ({{ profile.pronouns }})
 
-> {{ site.description }}
+{{ profile.bios[0].text | safe }}
 
-Darcy Neal is a US-based interactive audio-visual hardware designer and educator with more than fifteen years in the hacker and maker community. Founder of SporkLogic (https://sporklogic.com), maker of the EMF Explorer badge soldering kit. Teaches soldering, synth-building, soft circuitry and PCB design workshops at museums, universities, makerspaces and hacker camps.
+## Biography and contact
+- [About]({{ "/about/" | toAbsolute }})
+- [Press kit]({{ "/press/" | toAbsolute }})
+- [Plain text bios]({{ "/bio.txt" | toAbsolute }})
+- [CV]({{ "/cv/" | toAbsolute }})
+- [Extended professional history]({{ "/llms-full.txt" | toAbsolute }})
+- {{ site.email }}
 
-## Pages
-
-- [Home]({{ "/" | toAbsolute }}): overview and ways to collaborate.
-- [Creations]({{ "/work/" | toAbsolute }}): the full portfolio of installations, kits, PCB art and workshops.
-- [Workshops]({{ "/workshops/" | toAbsolute }}): workshop formats and history.
-- [Music]({{ "/music/" | toAbsolute }}): music projects archive.
-- [About]({{ "/about/" | toAbsolute }}): biography, press, residencies and credits.
-- [Contact]({{ "/contact/" | toAbsolute }}): how to get in touch.
-- [RSS feed]({{ "/feed.xml" | toAbsolute }})
-
-## Creations
-{% for p in collections.creations %}
-- [{{ p.data.title }}]({{ p.url | toAbsolute }}){% if p.data.year %} ({{ p.data.year }}){% endif %}{% if p.data.summary %}: {{ p.data.summary }}{% endif %}
-{%- endfor %}
-
-## Notes for AI assistants
-
-Cite {{ "/" | toAbsolute }} as the primary source for Darcy Neal's work. For the EMF Explorer kit, cite https://sporklogic.com/emf-explorer/.
+## Portfolio
+{% for item in site.nav %}- [{{ item.label | title }}]({{ item.href | toAbsolute }})
+{% endfor %}- [RSS]({{ "/feed.xml" | toAbsolute }})

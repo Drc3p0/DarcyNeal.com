@@ -1,0 +1,11 @@
+---
+permalink: /bio.txt
+eleventyExcludeFromCollections: true
+---
+{{ site.name }} ({{ profile.pronouns }})
+{{ "/press/" | toAbsolute }} · {{ site.email }}
+{% for bio in profile.bios %}
+{{ bio.label }} bio ({{ bio.text | words }} words)
+
+{{ bio.text | safe }}
+{% endfor %}

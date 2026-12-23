@@ -2,7 +2,7 @@
 layout: base.njk
 permalink: /about/
 title: About
-description: "Darcy Neal is an interactive audio-visual hardware designer and educator with fifteen-plus years of production experience, spanning gallery installations, live events, and manufactured products."
+heroImage: images/music/solo/rock-lottery-dans-silverleaf.jpg
 ---
 <div class="page-header">
   <div class="eyebrow mono">ABOUT</div>
@@ -10,43 +10,35 @@ description: "Darcy Neal is an interactive audio-visual hardware designer and ed
   <div class="meta mono" style="font-size:13px;color:var(--text-muted);">{{ site.location }}</div>
 </div>
 <div class="about-main">
-  <div class="about-portrait">
-    <div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px;border:1px dashed var(--border);">
-      <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--text-muted)" stroke-width="1.3"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
-      <div class="mono" style="font-size:11px;color:var(--text-muted);">portrait photo pending</div>
-    </div>
-  </div>
+  <div><figure class="about-portrait" style="margin:0"><img src="/images/music/solo/rock-lottery-dans-silverleaf.jpg" alt="Darcy Neal playing electric cello at Dan’s Silverleaf"></figure>
+  <div class="kit-links"><a href="/press/">Press kit &amp; bios</a><a href="/cv/">View CV</a></div></div>
   <div class="about-bio">
-    <p>Darcy is an interactive audio-visual hardware designer and educator with fifteen-plus years of production experience, spanning gallery installations, live events, and manufactured products. Work draws on a background rooted in the hacker and maker community: animatronic fabrication, boutique synthesizer production at 4MS Company, and five years directing Portland Community College&rsquo;s makerspace.</p>
-    <p>Founder of SporkLogic, a DIY electronics kit company built around collectible PCB art and teaching tools like the EMF Explorer. Also works as Campaign Project Manager at Crowd Supply, helping open-source hardware creators launch and fund their own products.</p>
-    <p>Teaching runs through everything: workshops at DEF CON, HOPE, ToorCamp, Chaos Communication Congress, Open Hardware Summit, and Bay Area Maker Faire. In 2026 Darcy developed the EMF Explorer Deluxe at Research at Scale in Shenzhen and taught electronics during the Arai-Eek residency in Chiang Mai.</p>
+    <p>I’m Darcy Neal, an {{ profile.identity }}. I play electric cello, build instruments, and teach people how to design and make electronic hardware.</p>
+    <p>I got into circuit bending in 2007. Some of my early instruments started out as radios, tape decks, and cameras. I still like the problem of figuring out how to play something that was never meant to be an instrument.</p>
+    <p>For a few years I spent my working days making <a href="/creations/animatronic-fabrication/">life-size animatronic dinosaurs</a>. I started out painting them. By the time I left, I’d worked on everything from the molds and feathers to the electronics that controlled their movements.</p>
+    <p>In Dallas, Haley Moore and I started LadyBrain Studios. For one series of <a href="/creations/flaming-lips-led-sculptures/">sculptures for The Flaming Lips</a>, I designed circuits that played music from an SD card and changed the lighting in response to the frequencies in each song.</p>
+    <p>I’ve also spent a lot of time on the other side of the instrument. I played cello on the first two Bludded Head albums and performed with Lily Taylor as Ulnae. One of the questions behind my <a href="/creations/sonic-textiles/">textile controllers</a> was how to make an instrument I could fold up and take to a show.</p>
+    <p>In Portland I worked on modular synthesizers at 4MS and spent five years running the Fab Lab at Portland Community College’s Cascade campus. I developed training so students from any department could use the equipment.</p>
+    <p>These days I design circuit boards and kits through <a href="https://sporklogic.com/">SporkLogic</a>. In my <a href="/creations/emf-explorer-workshops/">EMF Explorer workshop</a>, everyone solders a badge, plugs in headphones, and goes for a walk. A laptop trackpad chirps under a finger. A phone moving data makes a rhythmic pulse. You can spend a surprising amount of time listening to what’s in your pocket.</p>
+    <p>In January 2026 I took that circuit to <a href="/creations/research-at-scale/">Shenzhen</a> and built a version that listens through several antennas at once. In May I taught the original badge workshop in <a href="/creations/arai-eek/">Chiang Mai</a>, along with a sculpture workshop where the wire that carries current to the LEDs also holds the whole thing together.</p>
   </div>
 </div>
 
 <div class="about-lists">
-  <section class="about-list">
-    <div class="eyebrow mono">PRESS</div>
+  <section class="about-list experience" id="professional-experience">
+    <h2 class="eyebrow mono">Professional Experience</h2>
     <ul>
-      <li><a href="https://www.dallasobserver.com/music/instruments-of-creativity-meet-the-maker-of-noise-toys-8434774" target="_blank" rel="noopener">Instruments of Creativity: Meet the Maker of "Noise Toys"</a><span class="mono">Dallas Observer, Jeff Gage, 2016. Cover feature on the interactive work, musical collaborations, and LadyBrain Studios.</span></li>
-      <li><a href="https://www.dallasobserver.com/music/deep-ellums-lady-brain-studios-specializes-in-bizarre-noise-toys-for-musicians-7181711/" target="_blank" rel="noopener">Deep Ellum's Lady Brain Studios Specializes in Bizarre Noise Toys for Musicians</a><span class="mono">Dallas Observer, Jeremy Hallock, 2015. Interview with Darcy and Haley Moore about the studio and the Flaming Lips builds.</span></li>
-      <li><a href="/creations/oil-and-cotton-workshop/">5 freaky sounds at an electronic light musician's workshop</a><span class="mono">CW33, Hillary Juster, 2016. On the Oil and Cotton breadboard synth workshop.</span></li>
-      <li><a href="/creations/monolith-synth/">Tested: The Monolith, a Teensy-powered interactive synthesizer</a><span class="mono">Tested, 2017. Video feature from Bay Area Maker Faire.</span></li>
+      {% for role in profile.roles %}
+      <li>{% if role.url %}<a href="{{ role.url }}">{{ role.name }}</a>{% else %}<span>{{ role.name }}</span>{% endif %}<span class="mono">{{ role.title }}</span><p>{{ role.description | safe }}</p></li>
+      {% endfor %}
     </ul>
   </section>
   <section class="about-list">
+    <div class="eyebrow mono">PRESS</div>
+    {% include "coverage.njk" %}
+  </section>
+  <section class="about-list">
     <div class="eyebrow mono">RESIDENCIES, AWARDS, AND CREDITS</div>
-    <ul>
-      <li><a href="/creations/arai-eek/">Arai-Eek electronics artist residency</a><span class="mono">Chiang Mai, Thailand · May 2026</span></li>
-      <li><a href="/creations/research-at-scale/">Research at Scale residency</a><span class="mono">Chaihuo Makerspace and Seeed Studio, Shenzhen · January 2026</span></li>
-      <li><a href="/creations/souwester-sonic-textiles/">Sou’wester Arts Week · Sonic Textiles</a><span class="mono">Solo residency, Seaview, Washington · 2023</span></li>
-      <li><a href="/creations/souwester-trash-hackers/">Sou’wester Arts Week · Mobile Trash Lab</a><span class="mono">With the Trash Hackers Collective, 2021</span></li>
-      <li><a href="/creations/trash-hackers-collective/">PICA project funding</a><span class="mono">Portland Institute for Contemporary Art, for Trash Hackers Collective R&amp;D</span></li>
-      <li><a href="/creations/tech-as-art-case-study/">Tech as Art case study</a><span class="mono">National Endowment for the Arts, 2021</span></li>
-      <li><a href="/creations/signal-culture/">Signal Culture Toolmakers Residency</a><span class="mono">Owego, New York, 2016</span></li>
-      <li><a href="/creations/bronze-casting/">Dallas Makerspace bronze casting stipend</a><span class="mono">2013</span></li>
-      <li><span>Writers residency, Pittsburgh</span><span class="mono">2013. Developed electronics curricula for mixed-age groups; e-textile workshop guides reviewed in an interview with <a href="https://assemblepgh.org/" target="_blank" rel="noopener">ASSEMBLE</a>.</span></li>
-      <li><span>Installation assistant, Currents 2013 New Media Arts Festival</span><span class="mono">Santa Fe, New Mexico. A week of installing the exhibition ahead of opening night, with thanks to Frank Ragano and Mariannah Amster.</span></li>
-      <li><a href="/creations/two-bronze-doors/">Artist in residence, Two Bronze Doors</a><span class="mono">Dallas, 2012</span></li>
-    </ul>
+    {% include "credits.njk" %}
   </section>
 </div>

@@ -1,0 +1,19 @@
+---
+layout: base.njk
+title: Curriculum Vitae
+permalink: /cv/
+---
+<main class="kit">
+<header><span class="mono">CURRICULUM VITAE</span><h1 class="display-font">{{ site.name }}</h1>
+<p>{{ profile.identity | capitalize }} · {{ profile.pronouns }}</p>
+<div class="kit-links"><a href="mailto:{{ site.email }}">{{ site.email }}</a><a href="/press/">Press kit</a><a href="/about/">Biography</a><button type="button" onclick="window.print()">Print or save PDF</button></div></header>
+<section class="kit-row"><h2 class="display-font">Professional experience</h2><div>
+{% for role in profile.roles %}<p>{% if role.url %}<a href="{{ role.url }}">{{ role.name }}</a>{% else %}{{ role.name }}{% endif %}<br>{{ role.title }}</p>{% endfor %}
+</div></section>
+{% include "highlights.njk" %}
+<section class="kit-row"><h2 class="display-font">Residencies and awards</h2><div class="about-list">{% include "credits.njk" %}</div></section>
+<section class="kit-row"><h2 class="display-font">Selected teaching and appearances</h2><div>
+{% for event in appearances %}<p><span class="mono">{{ event.year }}</span> · <a href="{{ event.url }}">{{ event.event }}</a><br>{{ event.topic }}</p>{% endfor %}
+</div></section>
+<section class="kit-row"><h2 class="display-font">Music</h2><div>{% for item in collections.music | reverse %}<p><a href="{{ item.url }}">{{ item.data.title }}</a><br>{{ item.data.summary }}</p>{% endfor %}</div></section>
+</main>

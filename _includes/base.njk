@@ -20,7 +20,7 @@
 <meta name="twitter:description" content="{{ pageDesc }}">
 <meta name="twitter:image" content="{{ pageImage | toAbsolute }}">
 <link rel="alternate" type="application/atom+xml" title="{{ site.name }}" href="/feed.xml">
-{% jsonld page, title, pageDesc, pageImage, tags, tag, site %}
+{% jsonld page, title, pageDesc, pageImage, tags, tag, site, profile %}
 
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,300;0,400;1,300&family=Azeret+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="/css/style.css">
@@ -45,7 +45,7 @@
 {%- if not homeFooter %}
 <footer class="site-footer mono">
   <div>darcyneal.com</div>
-  <div><a href="/contact/">Contact</a> · <a href="/feed.xml">RSS</a></div>
+  <div><a href="/press/">Press kit</a> · <a href="/cv/">CV</a> · <a href="/contact/">Contact</a> · <a href="/feed.xml">RSS</a></div>
 </footer>
 {%- endif %}
 

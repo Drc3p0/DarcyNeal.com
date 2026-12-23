@@ -1,0 +1,153 @@
+{
+  "identity": "interdisciplinary artist, musician, electronics designer, and educator",
+  "pronouns": "they/them",
+  "topics": [
+    "Interactive sculpture",
+    "Electronic musical instruments",
+    "PCB design",
+    "Electronics education",
+    "Experimental music",
+    "E-textiles"
+  ],
+  "affiliations": [
+    "SporkLogic",
+    "Crowd Supply"
+  ],
+  "bios": [
+    {
+      "label": "Short",
+      "text": "Darcy Neal is an interdisciplinary artist, musician, electronics designer, and educator. They build interactive sculptures and experimental instruments, play electric cello, and teach electronic hardware design. Through SporkLogic, Neal designs circuit boards and kits including the EMF Explorer, a wearable device that makes electromagnetic activity audible through a headphone jack."
+    },
+    {
+      "label": "Standard",
+      "text": "Darcy Neal is an interdisciplinary artist, musician, electronics designer, and educator. Their work includes a synthesizer that several people can play at once, textile instruments that respond to touch, and a wearable circuit board that lets people hear the electromagnetic noise around them.\n\nNeal plays electric cello and builds instruments for their own performances and for other musicians. Through LadyBrain Studios, which they co-founded with Haley Moore, Neal designed audio and lighting circuits for a series of sculptures for The Flaming Lips.\n\nNeal founded SporkLogic, where they design illustrated circuit boards and electronics kits. They ran the Cascade campus Fab Lab at Portland Community College for five years and have taught workshops at DEF CON, Open Hardware Summit, and Maker Faire Bay Area. In their EMF Explorer workshop, participants solder a listening device and take it out for a walk. They listen for signals from laptops, phones, and nearby electronics."
+    },
+    {
+      "label": "Extended",
+      "text": "Darcy Neal is an interdisciplinary artist, musician, electronics designer, and educator. They build instruments that people play with light, touch, and movement. A circuit can take several forms in Neal’s practice. A six-voiced instrument they built for Wayne Coyne of The Flaming Lips, for example, led to a kit that students assembled in soldering workshops.\n\nNeal began experimenting with circuit bending in 2007. They play electric cello and handmade electronics, both solo and in collaborations that have included the Texas doom band Bludded Head and the performance duo Ulnae with vocalist Lily Taylor.\n\nNeal’s early fabrication work included painting, sculpting, and building electronics for life-size animatronic dinosaurs. In Dallas, Neal and Haley Moore co-founded LadyBrain Studios, where Neal designed circuits for sound-reactive sculptures for The Flaming Lips. In Portland, they worked on Eurorack synthesizer production at 4MS Company and ran Portland Community College’s Cascade Fab Lab for five years.\n\nThrough SporkLogic, Neal designs illustrated circuit boards and electronics kits. More than 1,000 people have taken their EMF Explorer workshop, building wearable devices that translate electromagnetic signals into sound. Neal also teaches artists how to turn drawings into circuit boards using KiCad.\n\nIn 2026, Neal developed a multi-antenna version of the EMF Explorer during the Research at Scale residency in Shenzhen, China. Later that year, they taught freeform LED sculpture and led an electromagnetic listening workshop at Arai-Eek in Chiang Mai, Thailand. Their earlier residencies include Signal Culture in Owego, New York, and two editions of Sou’wester Arts Week in Seaview, Washington.\n\nIn a freeform LED sculpture workshop, the wires serve two purposes. They carry current to the LEDs and hold the piece together, so each bend changes the shape of the finished object.\n\nNeal also works with open-source hardware creators at Crowd Supply, helping them plan and launch crowdfunding campaigns."
+    }
+  ],
+  "highlights": [
+    [
+      "2026",
+      "EMF Explorer Deluxe",
+      "Research at Scale, Shenzhen",
+      "emf-explorer-deluxe"
+    ],
+    [
+      "2023",
+      "Sonic Textiles",
+      "Fabric MIDI controllers at Sou’wester Arts Week",
+      "souwester-sonic-textiles"
+    ],
+    [
+      "2021",
+      "Tech as Art",
+      "Featured artist in a National Endowment for the Arts case study",
+      "tech-as-art-case-study"
+    ],
+    [
+      "2017",
+      "Monolith Synth",
+      "Best in Class, Maker Faire Bay Area, with Ross Fish and Ben Davis",
+      "monolith-synth"
+    ],
+    [
+      "2014–2015",
+      "The Flaming Lips",
+      "Audio and lighting circuits for LadyBrain Studios sculptures",
+      "flaming-lips-led-sculptures"
+    ],
+    [
+      "2011",
+      "Light-sensitive oscillator",
+      "Six-voice instrument for Wayne Coyne",
+      "flaming-lips-oscillator"
+    ]
+  ],
+  "roles": [
+    {
+      "name": "SporkLogic",
+      "url": "https://sporklogic.com/",
+      "title": "Founder",
+      "description": "I take on custom electronics commissions and design illustrated circuit boards and kits, including the <a href=\"/creations/emf-explorer-badge/\">EMF Explorer</a> badge."
+    },
+    {
+      "name": "Crowd Supply",
+      "url": "https://www.crowdsupply.com/",
+      "title": "Campaign Project Manager",
+      "description": "I work with open-source hardware creators to plan and launch crowdfunding campaigns."
+    },
+    {
+      "name": "Portland Community College",
+      "url": "/creations/pcc-fab-lab/",
+      "title": "Fab Lab Coordinator · 2017–2022",
+      "description": "I set up and ran the Cascade campus Fab Lab and developed equipment training for students across the college."
+    },
+    {
+      "name": "4MS Company",
+      "url": "/creations/4ms-company/",
+      "title": "Synthesizer production · 2016–2018",
+      "description": "I laid out circuit boards in KiCad, assembled surface-mount prototypes, and managed parts inventory for Eurorack modules."
+    },
+    {
+      "name": "MECCA Design and Production",
+      "url": "/creations/mecca-design-and-production/",
+      "title": "Freelance 3D designer and CNC operator · 2015",
+      "description": "I used a CNC mill to carve large-scale sculptures, starting with a gargoyle."
+    },
+    {
+      "name": "LadyBrain Studios",
+      "url": "/creations/flaming-lips-led-sculptures/",
+      "title": "Co-founder",
+      "description": "Haley Moore and I co-founded the studio in Dallas. I designed the audio and lighting circuits for a series of sound-reactive sculptures for The Flaming Lips."
+    },
+    {
+      "name": "Hanson Robotics",
+      "url": "",
+      "title": "Traveling robot operator",
+      "description": "I briefly traveled with Hanson Robotics to operate robots on location."
+    },
+    {
+      "name": "The Dinosaur Company",
+      "url": "/creations/animatronic-fabrication/",
+      "title": "Senior Artist and Assistant to the Art Director · 2008–2013",
+      "description": "When I joined Billings Productions, I painted life-size dinosaurs. Over five years I moved into sculpting, mold making, and designing the electronics that made the animatronics move."
+    }
+  ],
+  "credits": [
+    {
+      "html": "<a href=\"/creations/arai-eek/\">Arai-Eek electronics artist residency</a><span class=\"mono\">Chiang Mai, Thailand · May 2026</span>"
+    },
+    {
+      "html": "<a href=\"/creations/research-at-scale/\">Research at Scale residency</a><span class=\"mono\">Chaihuo Makerspace and Seeed Studio, Shenzhen · January 2026</span>"
+    },
+    {
+      "html": "<a href=\"/creations/souwester-sonic-textiles/\">Sou’wester Arts Week · Sonic Textiles</a><span class=\"mono\">Solo residency, Seaview, Washington · 2023</span>"
+    },
+    {
+      "html": "<a href=\"/creations/souwester-trash-hackers/\">Sou’wester Arts Week · Mobile Trash Lab</a><span class=\"mono\">With the Trash Hackers Collective, 2021</span>"
+    },
+    {
+      "html": "<a href=\"/creations/trash-hackers-collective/\">PICA project funding</a><span class=\"mono\">Portland Institute for Contemporary Art, for Trash Hackers Collective R&amp;D</span>"
+    },
+    {
+      "html": "<a href=\"/creations/tech-as-art-case-study/\">Tech as Art case study</a><span class=\"mono\">National Endowment for the Arts, 2021</span>"
+    },
+    {
+      "html": "<a href=\"/creations/signal-culture/\">Signal Culture Toolmakers Residency</a><span class=\"mono\">Owego, New York, 2016</span>"
+    },
+    {
+      "html": "<a href=\"/creations/bronze-casting/\">Dallas Makerspace bronze casting stipend</a><span class=\"mono\">2013</span>"
+    },
+    {
+      "html": "<a href=\"/creations/cyberpunk-apocalypse/\">Cyberpunk Apocalypse · Writers’ residency</a><span class=\"mono\">Pittsburgh, Pennsylvania · 2013</span>"
+    },
+    {
+      "html": "<span>Installation assistant, Currents 2013 New Media Arts Festival</span><span class=\"mono\">Santa Fe, New Mexico. A week of installing the exhibition ahead of opening night, with thanks to Frank Ragano and Mariannah Amster.</span>"
+    },
+    {
+      "html": "<a href=\"/creations/two-bronze-doors/\">Artist in residence, Two Bronze Doors</a><span class=\"mono\">Dallas, 2012</span>"
+    }
+  ]
+}

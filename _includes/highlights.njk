@@ -1,0 +1,3 @@
+<section class="kit-row"><h2 class="display-font">Selected work and recognition</h2><div>
+{% for item in profile.highlights %}<p><span class="mono">{{ item[0] }}</span> · <a href="/creations/{{ item[3] }}/">{{ item[1] }}</a><br>{{ item[2] }}</p>{% endfor %}
+</div></section>

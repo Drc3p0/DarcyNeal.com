@@ -1,0 +1,25 @@
+---
+permalink: /llms-full.txt
+eleventyExcludeFromCollections: true
+---
+# {{ site.name }} ({{ profile.pronouns }})
+{{ site.location }} · {{ site.email }}
+[Biography]({{ "/about/" | toAbsolute }}) · [Press kit]({{ "/press/" | toAbsolute }}) · [CV]({{ "/cv/" | toAbsolute }})
+
+{{ profile.bios[2].text | safe }}
+
+## Professional experience
+{% for role in profile.roles %}- {{ role.name }} · {{ role.title }}
+{% endfor %}
+## Residencies, awards and credits
+{% for item in profile.credits %}- {{ item.html | replace("</a><span", "</a> · <span") | replace("</span><span", "</span> · <span") | striptags | replace("&amp;", "&") | safe }}
+{% endfor %}
+## Workshops and appearances
+{% for item in appearances %}- {{ item.year }} · [{{ item.event }}]({% if item.url.startsWith("/") %}{{ item.url | toAbsolute }}{% else %}{{ item.url }}{% endif %}) · {{ item.topic | safe }}
+{% endfor %}
+## Projects and music
+{% for item in collections.creations.concat(collections.music) %}- [{{ item.data.title | safe }}]({{ item.url | toAbsolute }}) · {{ item.data.year or item.date.getFullYear() }} · {{ item.data.summary | safe }}
+{% endfor %}
+## External profiles
+{% for url in site.sameAs %}- {{ url }}
+{% endfor %}
