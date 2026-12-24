@@ -27,3 +27,5 @@ Always experimental. Constantly performative. Frequent soundscapes. Rarely beats
 Darcy plays electric cello and handmade electronics and performs under their full name. The sound is dark, sweltering climaxes of electronic frequencies with cello underneath. Darcy found circuit bending in 2007 and has been building audio circuits and strange instruments ever since, instruments that are played through physical interaction and, increasingly, light.
 
 The hero photo is from the A/V Party at Open Signal in Portland, 2018, with visuals by Megan McKissack. More tracks on [Bandcamp](https://darcyneal.bandcamp.com/).
+
+[Watch how I modified my electric cello](https://www.youtube.com/watch?v=ko4JkSatdak).

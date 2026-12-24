@@ -6,6 +6,9 @@ year: "2023"
 heroImage: "images/sonic-textiles/sonic-textiles-2.jpg"
 heroFit: contain
 summary: "I returned to Sou’wester for a solo residency to make a MIDI controller I could fold up and take to a show."
+videos:
+  - url: "https://www.youtube.com/watch?v=RxHPhZVKyKM"
+    title: "Sonic Textiles experiments"
 ---
 
 In March 2023 I presented my textile experiments in the Prairie Schooner at Sou’wester in Seaview, Washington. I was working on a problem that comes up when traveling with instruments. How much of a controller could I make out of fabric?

@@ -8,7 +8,9 @@ heroImage: "images/soft-circuitry-workshop/soft-circuit-student.jpg"
 gallery:
   - "images/soft-circuitry-workshop/etextile-circuit.jpg"
   - "images/soft-circuitry-workshop/etextile-meter.jpg"
-videos: []
+videos:
+  - url: "https://www.youtube.com/watch?v=9xx0i43XsB4"
+    title: "A soft circuit demonstration"
 ---
 This workshop walks students through designing their first working soft circuit. It opens with a survey of the techniques used in e-textiles and soft circuitry, then covers basic schematic reading and circuit design, and from there students build their own fabric circuits from vinyl-cut copper foil and conductive copper tape.
 

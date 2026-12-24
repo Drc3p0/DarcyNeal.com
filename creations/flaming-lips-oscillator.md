@@ -19,3 +19,7 @@ A light-reactive sculptural instrument commissioned by Wayne Coyne of The Flamin
 Six tentacles, built at Wayne's request, each carry a photocell and produce their own sound, with individual tone and volume controls. All six start tuned to the same frequency, so played together under changing light they build a wall of sound.
 
 The instrument led to a kit version, the All Seeing Eyes photocell oscillator, which Darcy went on to use in soldering workshops where students assembled their own circuits.
+
+## Related experiment
+
+[Tentacle oscillator and the heavens as a beam of light](https://www.youtube.com/watch?v=W6g24VZ8O_0)

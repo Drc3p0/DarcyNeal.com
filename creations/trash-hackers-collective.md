@@ -21,6 +21,8 @@ videos:
     title: "Mobile Trash Lab, Sou'wester Arts Week 2021"
   - url: "https://www.youtube.com/watch?v=pJ2zjwZFAh8"
     title: "Colorful sheets from scrap 3D printer filament and a T-shirt heat press"
+  - url: "https://www.youtube.com/watch?v=0QfYrLUg5x4"
+    title: "Making a bowl from bottle caps"
 ---
 
 [Trash Hackers Collective](https://trashhackers.org/) started as a grassroots effort to find new ways of repurposing discarded plastic, especially the kinds no local recycler will take. The group is artists, technologists, engineers, designers, educators, and learners, working out small-scale plastic recycling by doing it and sharing what they find. Follow along on [Instagram](https://www.instagram.com/trashhackers/).

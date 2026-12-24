@@ -17,6 +17,9 @@ gallery:
   - "images/sao-lapel-pins/sao-completed-backs.jpg"
   - "images/sao-lapel-pins/sao-glowbug-front-back.jpg"
   - "images/sao-lapel-pins/sao-so-much-glow.jpg"
+videos:
+  - url: "https://www.youtube.com/watch?v=w7ZLwP1DY8Q"
+    title: "Aeon Eye board, front and back"
 ---
 
 A series of art PCBs that can be worn two ways: as an [SAO (simple add-on)](https://hackaday.io/project/175182-simple-add-ons-sao) on a hacker badge, or as a lapel pin. Enamel pins are expensive in small runs; a printed circuit board costs a fraction as much, and it can also do everything a circuit board does. By treating the fabrication layers (copper, soldermask, silkscreen, bare substrate) as art layers, the boards read as illustrations first and circuits second.

@@ -24,11 +24,11 @@ layout: base.njk
   {%- for v in videos %}
   <div>
     {%- if v.url | youtubeId %}
-    <div class="video-embed"><iframe src="https://www.youtube.com/embed/{{ v.url | youtubeId }}" title="{{ v.title or title }}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+    <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/{{ v.url | youtubeId }}" title="{{ v.title or title }}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
     {%- else %}
     <div class="video-embed"><video src="/{{ v.url }}" controls preload="metadata"></video></div>
     {%- endif %}
-    {%- if v.title %}<div class="video-caption mono">{{ v.title }}</div>{% endif %}
+    {%- if v.title %}<div class="video-caption mono">{% if v.url | youtubeId %}<a href="{{ v.url }}">{{ v.title }} ↗</a>{% else %}{{ v.title }}{% endif %}</div>{% endif %}
   </div>
   {%- endfor %}
 </div>

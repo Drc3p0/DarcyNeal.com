@@ -19,6 +19,8 @@ videos:
     title: "Printing from shredded plastic"
   - url: "images/trashprinter/trashprinter-spiral-vase.mp4"
     title: "Spiral vase test print, August 2020"
+  - url: "https://www.youtube.com/watch?v=gs-kFytpFB4"
+    title: "A Trashprinter print in 28 seconds"
 ---
 
 The [Trashprinter](https://www.trashprinter.org/) is a large-format 3D printer that prints directly from shredded waste plastic, cutting out filament and giving landfill-bound plastic a use. The idea grew from the Precious Plastic movement and from a printhead designed by [Sam Smith](http://www.samsmith.work/) of the [Metabolizer project](https://hackaday.io/project/139958-metabolizer-a-recycling-center-powered-by-trash), who reworked the Precious Plastic injection molder into a lightweight, repeatable design made from common materials.
