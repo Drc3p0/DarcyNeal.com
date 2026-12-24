@@ -12,7 +12,7 @@ permalink: /cv/
 </div></section>
 {% include "highlights.njk" %}
 <section class="kit-row"><h2 class="display-font">Residencies and awards</h2><div class="about-list">{% include "credits.njk" %}</div></section>
-<section class="kit-row"><h2 class="display-font">Selected teaching and appearances</h2><div>
+<section id="teaching" class="kit-row"><h2 class="display-font">Selected teaching and appearances</h2><div>
 {% for event in appearances %}<p><span class="mono">{{ event.year }}</span> · <a href="{{ event.url }}">{{ event.event }}</a><br>{{ event.topic }}</p>{% endfor %}
 </div></section>
 <section class="kit-row"><h2 class="display-font">Music</h2><div>{% for item in collections.music | reverse %}<p><a href="{{ item.url }}">{{ item.data.title }}</a><br>{{ item.data.summary }}</p>{% endfor %}</div></section>

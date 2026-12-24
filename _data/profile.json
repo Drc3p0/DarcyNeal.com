@@ -24,7 +24,7 @@
     },
     {
       "label": "Extended",
-      "text": "Darcy Neal is an interdisciplinary artist, musician, electronics designer, and educator. They build instruments that people play with light, touch, and movement. A circuit can take several forms in Neal’s practice. A six-voiced instrument they built for Wayne Coyne of The Flaming Lips, for example, led to a kit that students assembled in soldering workshops.\n\nNeal began experimenting with circuit bending in 2007. They play electric cello and handmade electronics, both solo and in collaborations that have included the Texas doom band Bludded Head and the performance duo Ulnae with vocalist Lily Taylor.\n\nNeal’s early fabrication work included painting, sculpting, and building electronics for life-size animatronic dinosaurs. In Dallas, Neal and Haley Moore co-founded LadyBrain Studios, where Neal designed circuits for sound-reactive sculptures for The Flaming Lips. In Portland, they worked on Eurorack synthesizer production at 4MS Company and ran Portland Community College’s Cascade Fab Lab for five years.\n\nThrough SporkLogic, Neal designs illustrated circuit boards and electronics kits. More than 1,000 people have taken their EMF Explorer workshop, building wearable devices that translate electromagnetic signals into sound. Neal also teaches artists how to turn drawings into circuit boards using KiCad.\n\nIn 2026, Neal developed a multi-antenna version of the EMF Explorer during the Research at Scale residency in Shenzhen, China. Later that year, they taught freeform LED sculpture and led an electromagnetic listening workshop at Arai-Eek in Chiang Mai, Thailand. Their earlier residencies include Signal Culture in Owego, New York, and two editions of Sou’wester Arts Week in Seaview, Washington.\n\nIn a freeform LED sculpture workshop, the wires serve two purposes. They carry current to the LEDs and hold the piece together, so each bend changes the shape of the finished object.\n\nNeal also works with open-source hardware creators at Crowd Supply, helping them plan and launch crowdfunding campaigns."
+      "text": "Darcy Neal is an interdisciplinary artist, musician, electronics designer, and educator. They build instruments that people play with light, touch, and movement. A circuit can take several forms in Neal’s practice. A six-voiced instrument they built for Wayne Coyne of The Flaming Lips, for example, led to a kit that students assembled in soldering workshops.\n\nNeal began experimenting with circuit bending in 2007. They play electric cello and handmade electronics, both solo and in collaborations that have included the Texas doom band Bludded Head and the performance duo Ulnae with vocalist Lily Taylor.\n\nNeal’s early fabrication work included painting, sculpting, and building electronics for life-size animatronic dinosaurs. In Dallas, Neal and Haley Moore co-founded LadyBrain Studios, where Neal designed circuits for sound-reactive sculptures for The Flaming Lips. In Portland, they worked on Eurorack synthesizer production at 4MS Company and ran Portland Community College’s Cascade Fab Lab for five years.\n\nThrough SporkLogic, Neal designs illustrated circuit boards and electronics kits. More than 1,000 people have taken their EMF Explorer workshop, building wearable devices that translate electromagnetic signals into sound. Neal also teaches artists how to turn drawings into circuit boards using KiCad.\n\nIn 2026, Neal developed a multi-antenna version of the EMF Explorer during the Research at Scale residency in Shenzhen, China. Later that year, they taught freeform LED sculpture and led an electromagnetic listening workshop at Arai-Eek in Chiang Mai, Thailand. Their earlier residencies include Signal Culture in Owego, New York, and two editions of Sou’wester Arts Week in Seaview, Washington.\n\nIn a freeform LED sculpture workshop, the wires serve two purposes. They carry current to the LEDs and hold the piece together, so each bend changes the shape of the finished object.\n\nAt Crowd Supply, Neal advises hardware creators on planning and launching successful crowdfunding campaigns."
     }
   ],
   "highlights": [
@@ -76,7 +76,7 @@
       "name": "Crowd Supply",
       "url": "https://www.crowdsupply.com/",
       "title": "Campaign Project Manager",
-      "description": "I work with open-source hardware creators to plan and launch crowdfunding campaigns."
+      "description": "I work as a consultant with hardware creators to plan and launch successful crowdfunding campaigns."
     },
     {
       "name": "Portland Community College",
@@ -88,13 +88,13 @@
       "name": "4MS Company",
       "url": "/creations/4ms-company/",
       "title": "Synthesizer production · 2016–2018",
-      "description": "I laid out circuit boards in KiCad, assembled surface-mount prototypes, and managed parts inventory for Eurorack modules."
+      "description": "I laid out circuit boards in KiCad, assembled surface-mount prototypes, and managed parts inventory for Eurorack module production runs."
     },
     {
       "name": "MECCA Design and Production",
       "url": "/creations/mecca-design-and-production/",
       "title": "Freelance 3D designer and CNC operator · 2015",
-      "description": "I used a CNC mill to carve large-scale sculptures, starting with a gargoyle."
+      "description": "I worked with early CAD design to create CNC-milled sculptures for props and installations."
     },
     {
       "name": "LadyBrain Studios",
@@ -105,8 +105,8 @@
     {
       "name": "Hanson Robotics",
       "url": "",
-      "title": "Traveling robot operator",
-      "description": "I briefly traveled with Hanson Robotics to operate robots on location."
+      "title": "Robot operator",
+      "description": "I traveled with the Hanson Robotics team to operate the company’s humanoid robots on location."
     },
     {
       "name": "The Dinosaur Company",
@@ -129,7 +129,7 @@
       "html": "<a href=\"/creations/souwester-trash-hackers/\">Sou’wester Arts Week · Mobile Trash Lab</a><span class=\"mono\">With the Trash Hackers Collective, 2021</span>"
     },
     {
-      "html": "<a href=\"/creations/trash-hackers-collective/\">PICA project funding</a><span class=\"mono\">Portland Institute for Contemporary Art, for Trash Hackers Collective R&amp;D</span>"
+      "html": "<a href=\"/creations/trash-hackers-collective/\">Trash Hackers Collective · 2019</a><span class=\"mono\">Regional Arts &amp; Culture Council (RACC) Catalyst Grant · PICA Precipice Fund grant for ShredCore!</span>"
     },
     {
       "html": "<a href=\"/creations/tech-as-art-case-study/\">Tech as Art case study</a><span class=\"mono\">National Endowment for the Arts, 2021</span>"

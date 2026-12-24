@@ -1,7 +1,7 @@
 ---
 title: "Perot Museum Soldering Workshop"
 tag: "WORKSHOP · AUDIO"
-summary: "A step-by-step soldering class for 20 students at the Perot Museum in Dallas, built around Darcy's light theremin kit. Every student went home with a working instrument."
+summary: "Twenty students at the Perot Museum in Dallas learned to solder by building light theremins. Everyone went home with a working instrument."
 date: 2013-08-10
 year: "2013"
 heroImage: "images/perot-museum-workshop/perot-soldering-1.jpg"

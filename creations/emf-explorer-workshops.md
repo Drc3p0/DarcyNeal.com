@@ -1,16 +1,21 @@
 ---
 title: "EMF Explorer Workshops"
 tag: "WORKSHOP · HARDWARE"
-summary: "Build an EMF Explorer badge, then go listening: a soldering workshop that scales to 50 students and has been taught to over a thousand people worldwide."
+summary: "We solder a wearable receiver, then take it on a listening walk. What does a laptop sound like through the badge? How about an elevator?"
 date: 2024-04-01
 year: "2023 to present"
 heroImage: "images/emf-workshops/emf-workshop-bamf-2024.jpg"
 gallery:
-  - "images/emf-workshops/emf-workshop-39c3-stations.jpg"
-  - "images/emf-workshops/emf-workshop-toorcamp-2024.jpg"
-  - "images/emf-workshops/emf-workshop-dadalab.jpg"
-  - "images/emf-workshops/emf-workshop-bamf-2025-1.jpg"
-  - "images/emf-workshops/emf-workshop-bamf-2025-2.jpg"
+  - src: "images/emf-workshops/emf-workshop-39c3-stations.jpg"
+    caption: "Soldering stations for 50 participants at 39C3"
+  - src: "images/emf-workshops/emf-workshop-toorcamp-2024.jpg"
+    caption: "ToorCamp, 2024"
+  - src: "images/emf-workshops/emf-workshop-dadalab.jpg"
+    caption: "EMF Explorer at dadaLab"
+  - src: "images/emf-workshops/emf-workshop-bamf-2025-1.jpg"
+    caption: "Maker Faire Bay Area, 2025"
+  - src: "images/emf-workshops/emf-workshop-bamf-2025-2.jpg"
+    caption: "Maker Faire Bay Area, 2025"
 videos:
   - url: "https://www.youtube.com/watch?v=RpOQVFWgqNM"
     title: "EMF Explorer assembly guide"

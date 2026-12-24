@@ -21,15 +21,9 @@ description: "Wearables, PCB art, installations, and the interactive hardware bu
 </div>
 <section class="section workshop-history" id="residencies">
   <h2 class="display-font section-heading">Artist residencies</h2>
-  <ul class="history-list">
+  <div class="work-grid">
     {% for entry in collections.creations %}
-    {% if entry.data.tag and "RESIDENCY" in entry.data.tag %}
-    <li><a href="{{ entry.url }}">
-      <span class="history-year mono">{{ entry.data.year }}</span>
-      <span class="history-title display-font">{{ entry.data.title }}</span>
-      <span class="history-summary">{{ entry.data.summary }}</span>
-    </a></li>
-    {% endif %}
+      {% if entry.data.tag and "RESIDENCY" in entry.data.tag %}{% include "archive-card.njk" %}{% endif %}
     {% endfor %}
-  </ul>
+  </div>
 </section>

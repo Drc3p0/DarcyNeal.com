@@ -1,7 +1,7 @@
 ---
 title: "Freeform LED Workshop"
 tag: "WORKSHOP"
-summary: "Illuminated freeform sculptures built with no PCB or breadboard, taught as a hands-on workshop with an accompanying zine."
+summary: "The wire carries current to the LEDs and holds the sculpture together. We bend it into shape, solder the joints, and test the lights."
 date: 2026-11-27  # first published on this site; never on the old WordPress site
 order: 9
 heroFit: contain

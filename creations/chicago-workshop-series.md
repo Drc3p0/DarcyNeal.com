@@ -1,7 +1,7 @@
 ---
 title: "Designing Analog Audio Electronics"
 tag: "WORKSHOP · AUDIO"
-summary: "A sub-three-hour workshop on CMOS audio circuits and resistive inputs, built around a PCB kit of Darcy's own design. Taught in Chicago at SAIC with Nicolas Collins, at Columbia College, and at Pumping Station: One."
+summary: "At three workshops in Chicago, students built audio circuits from my kit and experimented with changing the sound by varying resistance."
 date: 2017-03-03
 year: "2017"
 heroImage: "images/chicago-workshop-series/saic-class.jpg"

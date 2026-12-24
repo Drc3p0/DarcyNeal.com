@@ -1,7 +1,7 @@
 ---
 title: "MECCA Design and Production"
 tag: "PRODUCTION · DIGITAL FABRICATION · 2015"
-summary: "Freelance 3D design and CNC work at a Dallas fabrication shop, starting with a CNC-milled gargoyle that changed how the shop sculpted."
+summary: "I used CAD and CNC milling to make sculptures for props and installations, from a gargoyle to a 16-foot sphere."
 date: 2015-03-01
 year: "2015"
 heroImage: "images/mecca/mecca-cnc-gargoyle.jpg"
@@ -12,8 +12,8 @@ gallery:
   - "images/mecca/mecca-piggy-banks.jpg"
 ---
 
-In 2015 Darcy worked as a freelance artist at [MECCA Design and Production](http://www.meccadesign.com/), a Dallas shop doing 3D prototyping and fabrication with 3D scanners, powder printers, MultiCam CNC mills, and large-scale vacuum formers.
+In 2015 I joined [MECCA Design and Production](http://www.meccadesign.com/) in Dallas as a freelance production artist. I wanted to see how much of the sculpting we could do on the shop’s CNC mill. My first test was a gargoyle. After that project, I took on 3D design and CNC operation for the shop.
 
-Hired as a production artist to help with sculpting, Darcy proposed using the CNC mill for 3D sculpting to speed up the workflow, and milled a gargoyle as the proof of concept. It worked, and Darcy moved into a role as 3D designer and CNC mill operator. This was newer technology for the shop at the time, and getting reliable results out of it took a lot of problem-solving and invention on each job.
+For one installation, our team built a 16-foot orb to represent a molecule. We used CNC-milled sections as forms for vacuum forming a lightweight shell, then assembled the sphere and added custom lighting.
 
-From there Darcy contributed to a run of team projects: a 16-foot orb built from CNC-milled sections that were vacuum-formed into a lightweight sphere, then assembled with custom lighting to recreate a molecule for a client; giant piggy banks carved for another client; and a 3D-scanned, powder-printed figurine made with Taylor Ratliff.
+Other projects included carving giant piggy banks and working with Taylor Ratliff to make a figurine from a 3D scan using a powder printer.

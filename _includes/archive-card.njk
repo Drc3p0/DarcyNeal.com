@@ -1,0 +1,6 @@
+<a class="card" href="{{ entry.url }}">
+  <div class="card-image"><img src="/{{ entry.data.heroImage }}" alt="{{ entry.data.heroAlt or '' }}" loading="lazy"></div>
+  <div class="card-tag mono">{% if entry.data.year %}{{ entry.data.year }} · {% endif %}{{ entry.data.tag }}</div>
+  <div class="card-title display-font">{{ entry.data.title }}</div>
+  <p class="card-desc">{{ entry.data.summary }}</p>
+</a>

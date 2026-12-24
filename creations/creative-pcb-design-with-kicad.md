@@ -1,7 +1,7 @@
 ---
 title: "Creative PCB Design with KiCad"
 tag: "WORKSHOP · PCB ART"
-summary: "A workshop on getting custom artwork into PCB design software, treating the board's layers as art layers, and using multicolor UV silkscreen for full-color detail."
+summary: "Bring a drawing into KiCad and decide which parts to print in ink, expose as copper, or cover with soldermask. We’ll prepare the files to send to a board manufacturer."
 date: 2025-01-15
 year: "2024 to present"
 heroFit: contain

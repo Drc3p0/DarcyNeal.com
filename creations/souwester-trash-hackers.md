@@ -3,7 +3,8 @@ title: "Sou’wester Arts Week · Mobile Trash Lab"
 tag: "RESIDENCY · SEAVIEW, WASHINGTON"
 date: 2021-03-01
 year: "2021"
-heroImage: "images/trash-hackers/trash-hackers-laser-cut-sheets.jpg"
+heroImage: "images/trash-hackers/mobile-trash-lab-2021.jpg"
+heroAlt: "A person in a blue coat holds two recycled plastic sculptures inside the Mobile Trash Lab."
 heroFit: contain
 summary: "With the Trash Hackers Collective, I brought a mobile recycling unit and sculpture gallery to the Washington coast."
 videos:

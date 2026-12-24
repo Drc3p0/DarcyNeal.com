@@ -9,61 +9,20 @@ heroImage: images/emf-badge/emf-badge-in-hand.jpg
   <div class="eyebrow mono">WORKSHOPS</div>
   <h1 class="display-font">Electronics workshops</h1>
   <p class="dek">{{ description }}</p>
+  <p id="events"><a href="/cv/#teaching">Teaching dates and venues →</a></p>
 </div>
-<div class="workshop-grid">
-  <div class="workshop-card">
-    <div class="thumb"><img src="/images/emf-badge/emf-badge-in-hand.jpg" alt="EMF Explorer Workshop" loading="lazy"></div>
-    <h3 class="display-font">EMF Explorer Workshop</h3>
-    <p>Build a wearable EMF sensing badge, then take it on a sound exploration walk to find electromagnetic signals in the wild. Scales to 50 students at a time.</p>
-    <div class="venues mono">DEF CON &middot; HOPE &middot; ToorCamp &middot; dadaLab &middot; Open Hardware Summit (Montréal 2024 and Berlin 2026) &middot; Chaos Communication Congress &middot; Maker Faire Bay Area (2024–2026)</div>
-  </div>
-  <div class="workshop-card">
-    <div class="thumb"><img src="/images/pathlighter/pathlighter-assembly.jpg" alt="Pathlighter Badge Workshop" loading="lazy"></div>
-    <h3 class="display-font">Pathlighter Badge Workshop</h3>
-    <p>A first-solder-friendly build, about 20 minutes start to finish, using the board&rsquo;s own fabrication layers as the art. Has reached over 450 students to date.</p>
-    <div class="venues mono">ToorCamp 2022 &middot; Chaos Communication Camp 2023</div>
-  </div>
-  <div class="workshop-card">
-    <div class="thumb"><img src="/images/freeform-led-workshop/IMG_5296.jpg" alt="A circular wire sculpture with glowing red LEDs held between two fingers" loading="lazy"></div>
-    <h3 class="display-font">Freeform LED Sculpture Workshop</h3>
-    <p>The wire holds the sculpture together and carries current to the LEDs. You’ll bend it into shape, solder the connections, and test the circuit. You’ll also get a zine with instructions.</p>
-    <div class="venues mono">Arai-Eek residency, Chiang Mai &middot; Open Hardware Summit, Berlin</div>
-  </div>
-  <div class="workshop-card">
-    <div class="thumb"><img src="/images/sao-lapel-pins/sao-aeon-eye-front-back.jpg" alt="Front and back of the Aeon Eye circuit board" loading="lazy"></div>
-    <h3 class="display-font">Creative PCB Design with KiCad</h3>
-    <p>I’ll show you how to turn a drawing into a circuit board. We’ll use copper, soldermask, and silkscreen to make the image, then prepare the files for fabrication.</p>
-    <div class="venues mono">Portland State University &middot; PDX Hackerspace &middot; WHY2025, Netherlands &middot; 39C3, Germany &middot; BornHack, Denmark &middot; Chaihuo Makerspace and TroubleMaker, Shenzhen</div>
-  </div>
-</div>
-
-<section class="section workshop-history" id="events">
-  <h2 class="display-font section-heading">Selected workshops and talks</h2>
-  <ul class="history-list">
-    {% for item in appearances %}
-    <li><a href="{{ item.url }}">
-      <span class="history-year mono">{{ item.year }}</span>
-      <span class="history-title display-font">{{ item.event }}</span>
-      <span class="history-summary">{{ item.topic }}</span>
-    </a></li>
+<div class="section">
+  <div class="work-grid">
+    {% set featured = ["emf-explorer-workshops", "creative-pcb-design-with-kicad", "freeform-led-workshop", "pathlighter"] %}
+    {% for slug in featured %}
+      {% for entry in collections.creations %}
+        {% if entry.fileSlug == slug %}{% include "archive-card.njk" %}{% endif %}
+      {% endfor %}
     {% endfor %}
-  </ul>
-</section>
-<div class="section workshop-history">
-  <div class="eyebrow mono reveal">WORKSHOP HISTORY</div>
-  <h2 class="display-font section-heading reveal">Workshop write-ups, 2013 to present</h2>
-  <p class="feature-dek reveal">Soldering, analog audio, soft circuits, MIDI, PCB art, and robotics, taught at art schools, hackerspaces, museums, and festivals.</p>
-  <ul class="history-list reveal-group">
-  {%- for entry in collections.creations %}
-    {%- if entry.data.tag and ("WORKSHOP" in entry.data.tag) and not ("WORKSHOP KIT" in entry.data.tag) %}
-    <li class="reveal">
-      <a href="{{ entry.url }}">
-        <span class="history-year mono">{{ entry.data.year or entry.date.getFullYear() }}</span>
-        <span class="history-title display-font">{{ entry.data.title }}</span>
-        <span class="history-summary">{{ entry.data.summary }}</span>
-      </a>
-    </li>
-    {%- endif %}
-  {%- endfor %}
-  </ul>
+    {% for entry in collections.creations | sort(true, false, "date") %}
+      {% if entry.data.tag and "WORKSHOP" in entry.data.tag and "WORKSHOP KIT" not in entry.data.tag and entry.fileSlug not in featured %}
+        {% include "archive-card.njk" %}
+      {% endif %}
+    {% endfor %}
+  </div>
 </div>
